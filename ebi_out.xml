@@ -334,7 +334,7 @@
     <barcode>isteburada_32474</barcode>
     <eklenme_tarihi>2026-12-25 12:34:03</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 12:34:03</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>30</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -386,7 +386,7 @@
     <barcode>isteburada_32472</barcode>
     <eklenme_tarihi>2026-12-25 12:21:42</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 12:21:42</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>28</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -438,7 +438,7 @@
     <barcode>isteburada_32470</barcode>
     <eklenme_tarihi>2026-12-25 10:52:37</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 10:52:37</siralam_tarihi>
-    <miktar>72</miktar>
+    <miktar>71</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -473,6 +473,7 @@
     </resim>
     <fiyat>
       <son_kullanici>229.9</son_kullanici>
+      <bayi_fiyati>99.9</bayi_fiyati>
       <para_birimi>TL</para_birimi>
     </fiyat>
     <marka>Clariss</marka>
@@ -489,7 +490,7 @@
     <barcode>isteburada_32468</barcode>
     <eklenme_tarihi>2026-12-25 10:42:47</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 10:42:47</siralam_tarihi>
-    <miktar>23</miktar>
+    <miktar>24</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -498,6 +499,7 @@
     </resim>
     <fiyat>
       <son_kullanici>229.9</son_kullanici>
+      <bayi_fiyati>99.9</bayi_fiyati>
       <para_birimi>TL</para_birimi>
     </fiyat>
     <marka>Clariss</marka>
@@ -514,7 +516,7 @@
     <barcode>isteburada_32467</barcode>
     <eklenme_tarihi>2026-12-25 10:40:20</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 10:40:20</siralam_tarihi>
-    <miktar>23</miktar>
+    <miktar>24</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -523,6 +525,7 @@
     </resim>
     <fiyat>
       <son_kullanici>249.9</son_kullanici>
+      <bayi_fiyati>99.9</bayi_fiyati>
       <para_birimi>TL</para_birimi>
     </fiyat>
     <marka>Clariss</marka>
@@ -617,7 +620,7 @@
     <barcode>isteburada_32463</barcode>
     <eklenme_tarihi>2026-12-25 10:30:31</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 10:30:31</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>23</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -773,7 +776,7 @@
     <barcode>isteburada_32457</barcode>
     <eklenme_tarihi>2026-12-25 10:07:57</eklenme_tarihi>
     <siralam_tarihi>2026-12-25 10:07:57</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>23</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -2150,7 +2153,7 @@
     <barcode>isteburada_32428</barcode>
     <eklenme_tarihi>2026-12-24 15:42:57</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 15:42:57</siralam_tarihi>
-    <miktar>59</miktar>
+    <miktar>60</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -2177,7 +2180,7 @@
     <barcode>isteburada_32427</barcode>
     <eklenme_tarihi>2026-12-24 15:33:01</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 15:33:01</siralam_tarihi>
-    <miktar>59</miktar>
+    <miktar>58</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -2333,7 +2336,7 @@
     <barcode>isteburada_32424</barcode>
     <eklenme_tarihi>2026-12-24 14:37:51</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 14:37:51</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>17</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -2394,7 +2397,7 @@
     <barcode>isteburada_32423</barcode>
     <eklenme_tarihi>2026-12-24 14:33:08</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 14:33:08</siralam_tarihi>
-    <miktar>17</miktar>
+    <miktar>18</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -2577,7 +2580,7 @@
     <barcode>isteburada_32420</barcode>
     <eklenme_tarihi>2026-12-24 14:21:20</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 14:21:20</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>23</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -3229,7 +3232,7 @@
     <barcode>isteburada_32409</barcode>
     <eklenme_tarihi>2026-12-24 12:47:58</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:47:58</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>31</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -3286,7 +3289,7 @@
     <barcode>isteburada_32408</barcode>
     <eklenme_tarihi>2026-12-24 12:44:40</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:44:40</siralam_tarihi>
-    <miktar>23</miktar>
+    <miktar>24</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -3343,7 +3346,7 @@
     <barcode>isteburada_32407</barcode>
     <eklenme_tarihi>2026-12-24 12:42:58</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:42:58</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>23</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -3457,7 +3460,7 @@
     <barcode>isteburada_32405</barcode>
     <eklenme_tarihi>2026-12-24 12:38:13</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:38:13</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>25</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -3567,7 +3570,7 @@
     <barcode>isteburada_32403</barcode>
     <eklenme_tarihi>2026-12-24 12:33:58</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:33:58</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>18</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -3624,7 +3627,7 @@
     <barcode>isteburada_BKO11253</barcode>
     <eklenme_tarihi>2026-09-26 13:53:31</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:32:18</siralam_tarihi>
-    <miktar>67</miktar>
+    <miktar>65</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -3651,7 +3654,7 @@
     <barcode>isteburada_BKO11261</barcode>
     <eklenme_tarihi>2026-09-28 11:16:31</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:32:15</siralam_tarihi>
-    <miktar>21</miktar>
+    <miktar>20</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -3675,7 +3678,7 @@
     <barcode>isteburada_BKO11254</barcode>
     <eklenme_tarihi>2026-09-26 13:58:51</eklenme_tarihi>
     <siralam_tarihi>2026-12-24 12:32:14</siralam_tarihi>
-    <miktar>70</miktar>
+    <miktar>67</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -3911,7 +3914,7 @@
     <barcode>isteburada_32394</barcode>
     <eklenme_tarihi>2026-12-23 13:45:25</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 13:45:25</siralam_tarihi>
-    <miktar>36</miktar>
+    <miktar>38</miktar>
     <kategori>Erkek Kolye</kategori>
     <AnaKategori>Erkek|Erkek Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -3969,7 +3972,7 @@
     <barcode>isteburada_32393</barcode>
     <eklenme_tarihi>2026-12-23 13:38:06</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 13:38:06</siralam_tarihi>
-    <miktar>48</miktar>
+    <miktar>45</miktar>
     <kategori>Erkek Kolye</kategori>
     <AnaKategori>Erkek|Erkek Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -3996,7 +3999,7 @@
     <barcode>isteburada_32392</barcode>
     <eklenme_tarihi>2026-12-23 13:33:52</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 13:33:52</siralam_tarihi>
-    <miktar>43</miktar>
+    <miktar>41</miktar>
     <kategori>Erkek Kolye</kategori>
     <AnaKategori>Erkek|Erkek Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -4076,7 +4079,7 @@
     <barcode>isteburada_32390</barcode>
     <eklenme_tarihi>2026-12-23 13:11:31</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 13:11:31</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>4</miktar>
     <kategori>Erkek Kolye</kategori>
     <AnaKategori>Erkek|Erkek Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -4130,7 +4133,7 @@
     <barcode>isteburada_32389</barcode>
     <eklenme_tarihi>2026-12-23 13:09:47</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 13:09:47</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>8</miktar>
     <kategori>Erkek Kolye</kategori>
     <AnaKategori>Erkek|Erkek Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -4187,7 +4190,7 @@
     <barcode>isteburada_32388</barcode>
     <eklenme_tarihi>2026-12-23 13:01:12</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 13:01:12</siralam_tarihi>
-    <miktar>49</miktar>
+    <miktar>51</miktar>
     <kategori>Erkek Kolye</kategori>
     <AnaKategori>Erkek|Erkek Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -4236,7 +4239,7 @@
     <barcode>isteburada_32387</barcode>
     <eklenme_tarihi>2026-12-23 09:08:13</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 09:08:13</siralam_tarihi>
-    <miktar>28</miktar>
+    <miktar>27</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4290,7 +4293,7 @@
     <barcode>isteburada_32385</barcode>
     <eklenme_tarihi>2026-12-23 09:02:38</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 09:02:38</siralam_tarihi>
-    <miktar>28</miktar>
+    <miktar>27</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4317,7 +4320,7 @@
     <barcode>isteburada_32384</barcode>
     <eklenme_tarihi>2026-12-23 08:58:43</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 08:58:43</siralam_tarihi>
-    <miktar>31</miktar>
+    <miktar>30</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4533,7 +4536,7 @@
     <barcode>isteburada_32376</barcode>
     <eklenme_tarihi>2026-12-23 08:34:55</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 08:34:55</siralam_tarihi>
-    <miktar>31</miktar>
+    <miktar>30</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4614,7 +4617,7 @@
     <barcode>isteburada_32373</barcode>
     <eklenme_tarihi>2026-12-23 08:29:49</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 08:29:49</siralam_tarihi>
-    <miktar>31</miktar>
+    <miktar>30</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4641,7 +4644,7 @@
     <barcode>isteburada_32372</barcode>
     <eklenme_tarihi>2026-12-23 08:28:11</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 08:28:11</siralam_tarihi>
-    <miktar>31</miktar>
+    <miktar>30</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4668,7 +4671,7 @@
     <barcode>isteburada_32371</barcode>
     <eklenme_tarihi>2026-12-23 08:22:43</eklenme_tarihi>
     <siralam_tarihi>2026-12-23 08:22:43</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -4841,7 +4844,7 @@
     <barcode>isteburada_32359</barcode>
     <eklenme_tarihi>2026-12-09 09:25:47</eklenme_tarihi>
     <siralam_tarihi>2026-12-22 17:05:00</siralam_tarihi>
-    <miktar>116</miktar>
+    <miktar>117</miktar>
     <kategori>Erkek Bileklik</kategori>
     <AnaKategori>Erkek|Erkek Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -4894,7 +4897,7 @@
     <barcode>isteburada_32330</barcode>
     <eklenme_tarihi>2026-12-04 10:44:06</eklenme_tarihi>
     <siralam_tarihi>2026-12-22 17:04:58</siralam_tarihi>
-    <miktar>55</miktar>
+    <miktar>57</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -5074,7 +5077,7 @@
     <barcode>isteburada_BR540</barcode>
     <eklenme_tarihi>2026-10-29 09:59:53</eklenme_tarihi>
     <siralam_tarihi>2026-12-22 13:58:57</siralam_tarihi>
-    <miktar>158</miktar>
+    <miktar>157</miktar>
     <kategori>Broş</kategori>
     <AnaKategori>Kadın|Broş|</AnaKategori>
     <kdv>20</kdv>
@@ -5471,7 +5474,7 @@
     <barcode>isteburada_BB6724</barcode>
     <eklenme_tarihi>2025-02-04 14:30:06</eklenme_tarihi>
     <siralam_tarihi>2026-12-22 13:24:10</siralam_tarihi>
-    <miktar>118</miktar>
+    <miktar>116</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -5497,7 +5500,7 @@
     <barcode>isteburada_BB6725</barcode>
     <eklenme_tarihi>2025-02-04 14:30:08</eklenme_tarihi>
     <siralam_tarihi>2026-12-22 13:24:09</siralam_tarihi>
-    <miktar>113</miktar>
+    <miktar>111</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -5784,7 +5787,7 @@
     <barcode>isteburada_32370</barcode>
     <eklenme_tarihi>2026-12-18 15:18:34</eklenme_tarihi>
     <siralam_tarihi>2026-12-18 15:18:34</siralam_tarihi>
-    <miktar>103</miktar>
+    <miktar>99</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -5846,7 +5849,7 @@
     <barcode>isteburada_32369</barcode>
     <eklenme_tarihi>2026-12-18 15:11:43</eklenme_tarihi>
     <siralam_tarihi>2026-12-18 15:11:43</siralam_tarihi>
-    <miktar>103</miktar>
+    <miktar>99</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -5908,7 +5911,7 @@
     <barcode>isteburada_32368</barcode>
     <eklenme_tarihi>2026-12-18 15:08:54</eklenme_tarihi>
     <siralam_tarihi>2026-12-18 15:08:54</siralam_tarihi>
-    <miktar>225</miktar>
+    <miktar>221</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -5974,7 +5977,7 @@
     <barcode>isteburada_32367</barcode>
     <eklenme_tarihi>2026-12-18 15:05:47</eklenme_tarihi>
     <siralam_tarihi>2026-12-18 15:05:47</siralam_tarihi>
-    <miktar>223</miktar>
+    <miktar>220</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -6148,7 +6151,7 @@
     <barcode>isteburada_BB8162</barcode>
     <eklenme_tarihi>2025-12-15 17:47:01</eklenme_tarihi>
     <siralam_tarihi>2026-12-15 09:23:22</siralam_tarihi>
-    <miktar>76</miktar>
+    <miktar>79</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -6960,7 +6963,7 @@
     <barcode>isteburada_BKO8906</barcode>
     <eklenme_tarihi>2024-07-27 09:57:59</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 14:00:30</siralam_tarihi>
-    <miktar>39</miktar>
+    <miktar>37</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -7008,7 +7011,7 @@
     <barcode>isteburada_BKO8905</barcode>
     <eklenme_tarihi>2024-07-27 09:57:56</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 14:00:29</siralam_tarihi>
-    <miktar>36</miktar>
+    <miktar>35</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -7468,7 +7471,7 @@
     <barcode>isteburada_BKO8194</barcode>
     <eklenme_tarihi>2024-01-26 14:24:03</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:50:18</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>21</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -7552,7 +7555,7 @@
     <barcode>isteburada_BKO8118</barcode>
     <eklenme_tarihi>2024-01-11 13:08:05</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:48:56</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>24</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -7578,7 +7581,7 @@
     <barcode>isteburada_BKO8033</barcode>
     <eklenme_tarihi>2023-12-21 10:54:57</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:48:14</siralam_tarihi>
-    <miktar>139</miktar>
+    <miktar>140</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -7607,7 +7610,7 @@
     <barcode>isteburada_BKO7928</barcode>
     <eklenme_tarihi>2023-12-08 12:38:24</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:44:07</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>13</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -7711,7 +7714,7 @@
     <barcode>isteburada_BB5361</barcode>
     <eklenme_tarihi>2023-08-04 12:24:58</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:41:37</siralam_tarihi>
-    <miktar>96</miktar>
+    <miktar>98</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -7988,7 +7991,7 @@
     <barcode>isteburada_BKO6441</barcode>
     <eklenme_tarihi>2022-05-11 08:03:06</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:37:28</siralam_tarihi>
-    <miktar>182</miktar>
+    <miktar>180</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -8016,7 +8019,7 @@
     <barcode>isteburada_BKO6392</barcode>
     <eklenme_tarihi>2022-04-26 12:19:37</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:37:26</siralam_tarihi>
-    <miktar>155</miktar>
+    <miktar>153</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -8098,7 +8101,7 @@
     <barcode>isteburada_BYK2191</barcode>
     <eklenme_tarihi>2022-02-02 13:11:35</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:33:54</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>15</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -8124,7 +8127,7 @@
     <barcode>isteburada_BYK2190</barcode>
     <eklenme_tarihi>2022-02-02 13:11:31</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:33:54</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>27</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -8200,7 +8203,7 @@
     <barcode>isteburada_BYK2072</barcode>
     <eklenme_tarihi>2021-11-05 12:17:15</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:31:24</siralam_tarihi>
-    <miktar>46</miktar>
+    <miktar>42</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -8227,7 +8230,7 @@
     <barcode>isteburada_BYK2071</barcode>
     <eklenme_tarihi>2021-11-05 12:17:11</eklenme_tarihi>
     <siralam_tarihi>2026-12-11 13:31:22</siralam_tarihi>
-    <miktar>55</miktar>
+    <miktar>53</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -8308,7 +8311,7 @@
     <barcode>isteburada_32361</barcode>
     <eklenme_tarihi>2026-12-09 09:48:01</eklenme_tarihi>
     <siralam_tarihi>2026-12-09 09:48:01</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>19</miktar>
     <kategori>Erkek Bileklik</kategori>
     <AnaKategori>Erkek|Erkek Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -8359,7 +8362,7 @@
     <barcode>isteburada_32360</barcode>
     <eklenme_tarihi>2026-12-09 09:43:29</eklenme_tarihi>
     <siralam_tarihi>2026-12-09 09:43:29</siralam_tarihi>
-    <miktar>53</miktar>
+    <miktar>54</miktar>
     <kategori>Erkek Bileklik</kategori>
     <AnaKategori>Erkek|Erkek Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -8414,7 +8417,7 @@
     <barcode>isteburada_32358</barcode>
     <eklenme_tarihi>2026-12-09 09:24:38</eklenme_tarihi>
     <siralam_tarihi>2026-12-09 09:24:38</siralam_tarihi>
-    <miktar>116</miktar>
+    <miktar>117</miktar>
     <kategori>Erkek Bileklik</kategori>
     <AnaKategori>Erkek|Erkek Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -8467,7 +8470,7 @@
     <barcode>isteburada_32357</barcode>
     <eklenme_tarihi>2026-12-08 13:10:50</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 13:10:50</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>21</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -8525,7 +8528,7 @@
     <barcode>isteburada_32356</barcode>
     <eklenme_tarihi>2026-12-08 13:04:28</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 13:04:28</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>13</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -8810,7 +8813,7 @@
     <barcode>isteburada_32351</barcode>
     <eklenme_tarihi>2026-12-08 12:40:02</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:40:02</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>31</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -8867,7 +8870,7 @@
     <barcode>isteburada_32350</barcode>
     <eklenme_tarihi>2026-12-08 12:36:08</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:36:08</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>32</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -8924,7 +8927,7 @@
     <barcode>isteburada_32349</barcode>
     <eklenme_tarihi>2026-12-08 12:32:38</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:32:38</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>30</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -8981,7 +8984,7 @@
     <barcode>isteburada_32348</barcode>
     <eklenme_tarihi>2026-12-08 12:28:59</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:28:59</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>31</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -9038,7 +9041,7 @@
     <barcode>isteburada_32347</barcode>
     <eklenme_tarihi>2026-12-08 12:23:32</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:23:32</siralam_tarihi>
-    <miktar>34</miktar>
+    <miktar>33</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -9152,7 +9155,7 @@
     <barcode>isteburada_32345</barcode>
     <eklenme_tarihi>2026-12-08 12:07:28</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:07:28</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>23</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -9209,7 +9212,7 @@
     <barcode>isteburada_32344</barcode>
     <eklenme_tarihi>2026-12-08 12:03:48</eklenme_tarihi>
     <siralam_tarihi>2026-12-08 12:03:48</siralam_tarihi>
-    <miktar>32</miktar>
+    <miktar>30</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -9983,7 +9986,7 @@
     <barcode>isteburada_32329</barcode>
     <eklenme_tarihi>2026-12-04 10:40:44</eklenme_tarihi>
     <siralam_tarihi>2026-12-04 10:40:44</siralam_tarihi>
-    <miktar>0</miktar>
+    <miktar>2</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -11204,7 +11207,7 @@
     <barcode>isteburada_32057</barcode>
     <eklenme_tarihi>2026-11-05 10:52:53</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:40</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>4</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11259,7 +11262,7 @@
     <barcode>isteburada_32058</barcode>
     <eklenme_tarihi>2026-11-05 10:57:39</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:38</siralam_tarihi>
-    <miktar>186</miktar>
+    <miktar>185</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11314,7 +11317,7 @@
     <barcode>isteburada_32059</barcode>
     <eklenme_tarihi>2026-11-05 11:01:06</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:36</siralam_tarihi>
-    <miktar>183</miktar>
+    <miktar>182</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11369,7 +11372,7 @@
     <barcode>isteburada_32060</barcode>
     <eklenme_tarihi>2026-11-05 11:06:34</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:34</siralam_tarihi>
-    <miktar>198</miktar>
+    <miktar>197</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11423,7 +11426,7 @@
     <barcode>isteburada_32061</barcode>
     <eklenme_tarihi>2026-11-05 11:12:06</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:32</siralam_tarihi>
-    <miktar>176</miktar>
+    <miktar>175</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11478,7 +11481,7 @@
     <barcode>isteburada_32062</barcode>
     <eklenme_tarihi>2026-11-05 11:15:43</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:30</siralam_tarihi>
-    <miktar>75</miktar>
+    <miktar>74</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11537,7 +11540,7 @@
     <barcode>isteburada_32063</barcode>
     <eklenme_tarihi>2026-11-05 11:20:56</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 21:18:29</siralam_tarihi>
-    <miktar>149</miktar>
+    <miktar>148</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11637,7 +11640,7 @@
     <barcode>isteburada_BKO5903</barcode>
     <eklenme_tarihi>2021-11-17 12:13:28</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 14:03:14</siralam_tarihi>
-    <miktar>56</miktar>
+    <miktar>57</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11689,7 +11692,7 @@
     <barcode>isteburada_BKO7291</barcode>
     <eklenme_tarihi>2023-05-31 10:32:53</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 14:03:08</siralam_tarihi>
-    <miktar>45</miktar>
+    <miktar>43</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -11982,7 +11985,7 @@
     <barcode>isteburada_BKP12007</barcode>
     <eklenme_tarihi>2026-08-01 09:26:25</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 13:50:35</siralam_tarihi>
-    <miktar>38</miktar>
+    <miktar>39</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -12088,7 +12091,7 @@
     <barcode>isteburada_BKP12005</barcode>
     <eklenme_tarihi>2026-08-01 09:26:07</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 13:48:32</siralam_tarihi>
-    <miktar>35</miktar>
+    <miktar>36</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -12353,7 +12356,7 @@
     <barcode>isteburada_BKP11999</barcode>
     <eklenme_tarihi>2026-08-01 09:01:52</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 13:25:05</siralam_tarihi>
-    <miktar>46</miktar>
+    <miktar>47</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -12377,7 +12380,7 @@
     <barcode>isteburada_32310</barcode>
     <eklenme_tarihi>2026-12-03 13:08:16</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 13:08:16</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>28</miktar>
     <kategori>Broş</kategori>
     <AnaKategori>Kadın|Broş|</AnaKategori>
     <kdv>20</kdv>
@@ -12467,7 +12470,7 @@
     <barcode>isteburada_32308</barcode>
     <eklenme_tarihi>2026-12-03 12:32:42</eklenme_tarihi>
     <siralam_tarihi>2026-12-03 12:32:42</siralam_tarihi>
-    <miktar>306</miktar>
+    <miktar>305</miktar>
     <kategori>Erkek Küpe</kategori>
     <AnaKategori>Erkek|Erkek Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -13055,7 +13058,7 @@
     <barcode>isteburada_32297</barcode>
     <eklenme_tarihi>2026-11-30 12:49:47</eklenme_tarihi>
     <siralam_tarihi>2026-11-30 12:49:47</siralam_tarihi>
-    <miktar>3</miktar>
+    <miktar>4</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -13183,7 +13186,7 @@
     <barcode>isteburada_32295</barcode>
     <eklenme_tarihi>2026-11-30 12:30:22</eklenme_tarihi>
     <siralam_tarihi>2026-11-30 12:30:22</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>16</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -13419,67 +13422,6 @@
       </filtre>
     </filtreler>
     <aciklama>Zarif ve dikkat çekici tasarımıyla öne çıkan bu 4&amp;#39;lü kadın yüzük kombini, tarzınıza modern bir dokunuş katar. Farklı halka ve taş detaylarının uyumlu birleşiminden oluşan bu model, hem günlük kombinlerinizde hem de özel davetlerde şıklığınızı tamamlar. Ürün materyali pirinçtir. Ürünlerin özelliklerini kaybetmeden daha uzun süre kullanılabilmesi için parfüm, su, deterjan, dezenfektan gibi sıvı kimyasallardan uzak tutularak kullanılması tavsiye edilir.</aciklama>
-  </Urun>
-  <Urun>
-    <adi>Pirinç Çoklu Zirkon Taşlı Kadın Yüzük</adi>
-    <stok_kodu>32291</stok_kodu>
-    <product_id/>
-    <id>6b0d5469c9ab9454060fe1cb</id>
-    <barcode>isteburada_32291</barcode>
-    <eklenme_tarihi>2026-11-30 11:48:09</eklenme_tarihi>
-    <siralam_tarihi>2026-11-30 11:48:09</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Bayan Yüzük ve Kombinler</kategori>
-    <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/6b0d5469c9ab9454060fe1cb-c2044c2d-96ca-4e8e-9fc0-38a2aa699708.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>499.9</son_kullanici>
-      <bayi_fiyati>259.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Beyaz</value>
-      </filtre>
-    </filtreler>
-    <aciklama>Pirinç Çoklu Taşlı Kadın Yüzük, zarif ve dikkat çekici tasarımıyla kombinlerinize şıklık katıyor. Farklı halka detaylarının bir arada kullanıldığı bu özel model, günlük stilinizde ve özel günlerde rahatlıkla tercih edebileceğiniz şık bir aksesuardır. Tarzınızı tamamlamak veya sevdiklerinize anlamlı bir hediye sunmak için ideal bir seçenektir.</aciklama>
   </Urun>
   <Urun>
     <adi>Pirinç Zirkon Taşlı Siyah Mineli Katmanlı Kadın Yüzük</adi>
@@ -13721,7 +13663,7 @@
     <barcode>isteburada_32286</barcode>
     <eklenme_tarihi>2026-11-30 10:20:22</eklenme_tarihi>
     <siralam_tarihi>2026-11-30 10:20:22</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>12</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -14068,7 +14010,7 @@
     <barcode>isteburada_32280</barcode>
     <eklenme_tarihi>2026-11-30 09:41:26</eklenme_tarihi>
     <siralam_tarihi>2026-11-30 09:41:26</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>13</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -14444,7 +14386,7 @@
     <barcode>isteburada_32273</barcode>
     <eklenme_tarihi>2026-11-28 10:05:12</eklenme_tarihi>
     <siralam_tarihi>2026-11-28 10:05:12</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>3</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -15585,7 +15527,7 @@
     <barcode>isteburada_BKP11863</barcode>
     <eklenme_tarihi>2026-06-10 13:45:19</eklenme_tarihi>
     <siralam_tarihi>2026-11-27 15:04:07</siralam_tarihi>
-    <miktar>40</miktar>
+    <miktar>39</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -16426,7 +16368,7 @@
     <barcode>isteburada_32240</barcode>
     <eklenme_tarihi>2026-11-27 13:25:24</eklenme_tarihi>
     <siralam_tarihi>2026-11-27 13:25:24</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>22</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -16483,7 +16425,7 @@
     <barcode>isteburada_32239</barcode>
     <eklenme_tarihi>2026-11-27 12:19:08</eklenme_tarihi>
     <siralam_tarihi>2026-11-27 12:19:08</siralam_tarihi>
-    <miktar>17</miktar>
+    <miktar>18</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -16654,7 +16596,7 @@
     <barcode>isteburada_32236</barcode>
     <eklenme_tarihi>2026-11-27 12:09:57</eklenme_tarihi>
     <siralam_tarihi>2026-11-27 12:09:57</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>17</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -16882,7 +16824,7 @@
     <barcode>isteburada_BB8839</barcode>
     <eklenme_tarihi>2026-07-28 10:08:15</eklenme_tarihi>
     <siralam_tarihi>2026-11-27 11:53:47</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>17</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -17282,7 +17224,7 @@
     <barcode>isteburada_32229</barcode>
     <eklenme_tarihi>2026-11-27 10:13:14</eklenme_tarihi>
     <siralam_tarihi>2026-11-27 10:13:14</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -20879,7 +20821,7 @@
     <barcode>isteburada_32167</barcode>
     <eklenme_tarihi>2026-11-12 13:09:51</eklenme_tarihi>
     <siralam_tarihi>2026-11-12 13:09:51</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>11</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -21065,7 +21007,7 @@
     <barcode>isteburada_32164</barcode>
     <eklenme_tarihi>2026-11-12 13:03:20</eklenme_tarihi>
     <siralam_tarihi>2026-11-12 13:03:20</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>27</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -21127,7 +21069,7 @@
     <barcode>isteburada_32163</barcode>
     <eklenme_tarihi>2026-11-12 13:01:32</eklenme_tarihi>
     <siralam_tarihi>2026-11-12 13:01:32</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>25</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -21818,7 +21760,7 @@
     <barcode>isteburada_32145</barcode>
     <eklenme_tarihi>2026-11-12 11:14:38</eklenme_tarihi>
     <siralam_tarihi>2026-11-12 11:14:38</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>4</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -21872,67 +21814,6 @@
     <aciklama>Zarif ve dikkat çekici tasarımıyla öne çıkan vintage kadın küpe, tarzınıza nostaljik bir dokunuş katar. Günlük kombinlerinizde veya özel davetlerde stilinizi tamamlayacak şık bir aksesuardır. Özenle tasarlanan detaylarıyla hem kendiniz hem de sevdikleriniz için harika bir hediye seçeneğidir.</aciklama>
   </Urun>
   <Urun>
-    <adi>Vintage Kadın Küpe</adi>
-    <stok_kodu>32144</stok_kodu>
-    <product_id/>
-    <id>6af5912c9d150229380ff024</id>
-    <barcode>isteburada_32144</barcode>
-    <eklenme_tarihi>2026-11-12 11:13:00</eklenme_tarihi>
-    <siralam_tarihi>2026-11-12 11:13:00</siralam_tarihi>
-    <miktar>3</miktar>
-    <kategori>Küpe</kategori>
-    <AnaKategori>Kadın|Küpe|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/6af5912c9d150229380ff024-21880809-0ab1-459e-9271-39658bc37f2c.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>229.9</son_kullanici>
-      <bayi_fiyati>79.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Beyaz</value>
-      </filtre>
-    </filtreler>
-    <aciklama>Zarif ve dikkat çekici tasarımıyla öne çıkan pirinç küpedir. Tarz olarak vintage tarzıdır. Dikkatli kullanımda kararma olmaz. Günlük kombinlerinizde ve özel günlerinizde stilinizi tamamlayacak şık bir seçenektir.</aciklama>
-  </Urun>
-  <Urun>
     <adi>Pirinç Vintage Kadın Küpe</adi>
     <stok_kodu>32143</stok_kodu>
     <product_id/>
@@ -21940,7 +21821,7 @@
     <barcode>isteburada_32143</barcode>
     <eklenme_tarihi>2026-11-12 11:11:12</eklenme_tarihi>
     <siralam_tarihi>2026-11-12 11:11:12</siralam_tarihi>
-    <miktar>21</miktar>
+    <miktar>19</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -23091,7 +22972,7 @@
     <barcode>isteburada_32123</barcode>
     <eklenme_tarihi>2026-11-12 09:31:50</eklenme_tarihi>
     <siralam_tarihi>2026-11-12 09:31:50</siralam_tarihi>
-    <miktar>59</miktar>
+    <miktar>58</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -24874,7 +24755,7 @@
     <barcode>isteburada_32091</barcode>
     <eklenme_tarihi>2026-11-06 12:42:21</eklenme_tarihi>
     <siralam_tarihi>2026-11-06 12:42:21</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>29</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -24931,7 +24812,7 @@
     <barcode>isteburada_32090</barcode>
     <eklenme_tarihi>2026-11-06 12:39:55</eklenme_tarihi>
     <siralam_tarihi>2026-11-06 12:39:55</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>26</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -25530,7 +25411,7 @@
     <barcode>isteburada_32079</barcode>
     <eklenme_tarihi>2026-11-06 08:52:47</eklenme_tarihi>
     <siralam_tarihi>2026-11-06 08:52:47</siralam_tarihi>
-    <miktar>27</miktar>
+    <miktar>26</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -25652,7 +25533,7 @@
     <barcode>isteburada_32077</barcode>
     <eklenme_tarihi>2026-11-06 08:47:07</eklenme_tarihi>
     <siralam_tarihi>2026-11-06 08:47:07</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>23</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -26401,7 +26282,7 @@
     <barcode>isteburada_BB8576</barcode>
     <eklenme_tarihi>2026-06-17 17:16:07</eklenme_tarihi>
     <siralam_tarihi>2026-11-04 15:19:53</siralam_tarihi>
-    <miktar>71</miktar>
+    <miktar>70</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -27335,7 +27216,7 @@
     <barcode>isteburada_32055</barcode>
     <eklenme_tarihi>2026-11-03 11:23:50</eklenme_tarihi>
     <siralam_tarihi>2026-11-03 11:23:50</siralam_tarihi>
-    <miktar>52</miktar>
+    <miktar>50</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -27401,7 +27282,7 @@
     <barcode>isteburada_32054</barcode>
     <eklenme_tarihi>2026-11-03 11:14:08</eklenme_tarihi>
     <siralam_tarihi>2026-11-03 11:14:08</siralam_tarihi>
-    <miktar>62</miktar>
+    <miktar>60</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -27463,7 +27344,7 @@
     <barcode>isteburada_32053</barcode>
     <eklenme_tarihi>2026-11-03 11:05:34</eklenme_tarihi>
     <siralam_tarihi>2026-11-03 11:05:34</siralam_tarihi>
-    <miktar>42</miktar>
+    <miktar>40</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -27525,7 +27406,7 @@
     <barcode>isteburada_32052</barcode>
     <eklenme_tarihi>2026-11-03 10:48:44</eklenme_tarihi>
     <siralam_tarihi>2026-11-03 10:48:44</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>26</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -27762,7 +27643,7 @@
     <barcode>isteburada_32047</barcode>
     <eklenme_tarihi>2026-11-03 09:34:08</eklenme_tarihi>
     <siralam_tarihi>2026-11-03 09:34:08</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>28</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -29302,7 +29183,7 @@
     <barcode>isteburada_BKO10777</barcode>
     <eklenme_tarihi>2025-12-15 17:31:31</eklenme_tarihi>
     <siralam_tarihi>2026-11-02 11:33:35</siralam_tarihi>
-    <miktar>76</miktar>
+    <miktar>75</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -29657,7 +29538,7 @@
     <barcode>isteburada_32014</barcode>
     <eklenme_tarihi>2026-11-02 07:41:04</eklenme_tarihi>
     <siralam_tarihi>2026-11-02 07:41:04</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>4</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -30469,7 +30350,7 @@
     <barcode>isteburada_BB8944</barcode>
     <eklenme_tarihi>2026-10-24 11:13:19</eklenme_tarihi>
     <siralam_tarihi>2026-10-24 11:13:19</siralam_tarihi>
-    <miktar>0</miktar>
+    <miktar>1</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -31872,7 +31753,7 @@
     <barcode>isteburada_BKO10705</barcode>
     <eklenme_tarihi>2025-11-15 15:21:09</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:48</siralam_tarihi>
-    <miktar>42</miktar>
+    <miktar>40</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -31990,7 +31871,7 @@
     <barcode>isteburada_BKO10707</barcode>
     <eklenme_tarihi>2025-11-15 15:21:23</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:45</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>31</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -32167,7 +32048,7 @@
     <barcode>isteburada_BKO10709</barcode>
     <eklenme_tarihi>2025-11-15 15:21:35</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:39</siralam_tarihi>
-    <miktar>38</miktar>
+    <miktar>36</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -32226,7 +32107,7 @@
     <barcode>isteburada_BKO10711</barcode>
     <eklenme_tarihi>2025-11-15 15:21:47</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:36</siralam_tarihi>
-    <miktar>27</miktar>
+    <miktar>25</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -32344,7 +32225,7 @@
     <barcode>isteburada_BKO10713</barcode>
     <eklenme_tarihi>2025-11-15 15:21:57</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:31</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>3</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -32525,7 +32406,7 @@
     <barcode>isteburada_BKO10717</barcode>
     <eklenme_tarihi>2025-11-15 15:22:23</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:17</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>16</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -32643,7 +32524,7 @@
     <barcode>isteburada_BKO10719</barcode>
     <eklenme_tarihi>2025-11-15 15:22:36</eklenme_tarihi>
     <siralam_tarihi>2026-10-23 12:03:11</siralam_tarihi>
-    <miktar>55</miktar>
+    <miktar>54</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -33737,7 +33618,7 @@
     <barcode>isteburada_BB8909</barcode>
     <eklenme_tarihi>2026-10-19 15:35:25</eklenme_tarihi>
     <siralam_tarihi>2026-10-19 15:35:25</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>14</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -33762,7 +33643,7 @@
     <barcode>isteburada_BKO11270</barcode>
     <eklenme_tarihi>2026-10-19 15:31:17</eklenme_tarihi>
     <siralam_tarihi>2026-10-19 15:31:17</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>0</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -33889,7 +33770,7 @@
     <barcode>isteburada_BKO11266</barcode>
     <eklenme_tarihi>2026-10-19 14:22:37</eklenme_tarihi>
     <siralam_tarihi>2026-10-19 14:22:37</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>28</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -34068,7 +33949,7 @@
     <barcode>isteburada_BKP12197</barcode>
     <eklenme_tarihi>2026-10-19 12:04:08</eklenme_tarihi>
     <siralam_tarihi>2026-10-19 12:04:08</siralam_tarihi>
-    <miktar>80</miktar>
+    <miktar>79</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -34503,7 +34384,7 @@
     <barcode>isteburada_BB8905</barcode>
     <eklenme_tarihi>2026-10-14 11:36:25</eklenme_tarihi>
     <siralam_tarihi>2026-10-14 11:36:25</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>19</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -34553,7 +34434,7 @@
     <barcode>isteburada_BB8903</barcode>
     <eklenme_tarihi>2026-10-14 11:35:42</eklenme_tarihi>
     <siralam_tarihi>2026-10-14 11:35:42</siralam_tarihi>
-    <miktar>11</miktar>
+    <miktar>12</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -34601,7 +34482,7 @@
     <barcode>isteburada_BB8901</barcode>
     <eklenme_tarihi>2026-10-14 11:34:56</eklenme_tarihi>
     <siralam_tarihi>2026-10-14 11:34:56</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>17</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -34968,7 +34849,7 @@
     <barcode>isteburada_BYK4328</barcode>
     <eklenme_tarihi>2026-10-10 13:31:28</eklenme_tarihi>
     <siralam_tarihi>2026-10-10 13:31:28</siralam_tarihi>
-    <miktar>12</miktar>
+    <miktar>11</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -35424,7 +35305,7 @@
     <barcode>isteburada_BYK4320</barcode>
     <eklenme_tarihi>2026-10-10 13:30:35</eklenme_tarihi>
     <siralam_tarihi>2026-10-10 13:30:35</siralam_tarihi>
-    <miktar>3</miktar>
+    <miktar>2</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -35481,7 +35362,7 @@
     <barcode>isteburada_BYK4318</barcode>
     <eklenme_tarihi>2026-10-10 13:30:20</eklenme_tarihi>
     <siralam_tarihi>2026-10-10 13:30:20</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>12</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -37495,7 +37376,7 @@
     <barcode>isteburada_SN810</barcode>
     <eklenme_tarihi>2026-10-07 09:40:17</eklenme_tarihi>
     <siralam_tarihi>2026-10-07 09:40:17</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>12</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -37973,7 +37854,7 @@
     <barcode>isteburada_BKP12169</barcode>
     <eklenme_tarihi>2026-09-25 10:45:05</eklenme_tarihi>
     <siralam_tarihi>2026-09-25 10:45:05</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>4</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -38069,7 +37950,7 @@
     <barcode>isteburada_BKP12165</barcode>
     <eklenme_tarihi>2026-09-25 10:43:51</eklenme_tarihi>
     <siralam_tarihi>2026-09-25 10:43:51</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>18</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -38592,7 +38473,7 @@
     <barcode>isteburada_BKO11246</barcode>
     <eklenme_tarihi>2026-09-22 10:19:55</eklenme_tarihi>
     <siralam_tarihi>2026-09-22 10:19:55</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>5</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -38653,7 +38534,7 @@
     <barcode>isteburada_BKO11241</barcode>
     <eklenme_tarihi>2026-09-22 10:18:32</eklenme_tarihi>
     <siralam_tarihi>2026-09-22 10:18:32</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>7</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -38875,47 +38756,6 @@
       <filtre>
         <name>Renk</name>
         <value>Gümüş</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Ürün materyali pirinçtir. - Ürünlerin özelliklerini kaybetmeden daha uzun süre kullanılabilmesi için, parfüm, su, deterjan, dezenfektan gibi sıvı kimyasallardan uzak tutularak kullanılması tavsiye edilir. Dikkatli kullanımda kararma yapmaz.- Su parfüm gibi etmenlere maruz kalmadığı sürece ürünlerimizde kararma, bozulma olmaz. Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
-  </Urun>
-  <Urun>
-    <adi>Pirinç Gold Renk Zirkon Taşlı Yonca Figür Zincir Model Kadın Bileklik</adi>
-    <stok_kodu>BB6818</stok_kodu>
-    <product_id/>
-    <id>67cad53a3e2d8c965a0b97b6</id>
-    <barcode>isteburada_BB6818</barcode>
-    <eklenme_tarihi>2025-03-07 12:15:06</eklenme_tarihi>
-    <siralam_tarihi>2026-09-16 14:17:24</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Bayan Bileklik</kategori>
-    <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1741347560_BB6818.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>299.9</son_kullanici>
-      <bayi_fiyati>119.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
       </filtre>
     </filtreler>
     <aciklama>- Ürün materyali pirinçtir. - Ürünlerin özelliklerini kaybetmeden daha uzun süre kullanılabilmesi için, parfüm, su, deterjan, dezenfektan gibi sıvı kimyasallardan uzak tutularak kullanılması tavsiye edilir. Dikkatli kullanımda kararma yapmaz.- Su parfüm gibi etmenlere maruz kalmadığı sürece ürünlerimizde kararma, bozulma olmaz. Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
@@ -39353,7 +39193,7 @@
     <barcode>isteburada_BB7951</barcode>
     <eklenme_tarihi>2025-09-16 13:22:12</eklenme_tarihi>
     <siralam_tarihi>2026-09-16 14:05:09</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -39377,7 +39217,7 @@
     <barcode>isteburada_BB7953</barcode>
     <eklenme_tarihi>2025-09-16 13:22:27</eklenme_tarihi>
     <siralam_tarihi>2026-09-16 14:02:49</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>24</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -39854,7 +39694,7 @@
     <barcode>isteburada_BKO10484</barcode>
     <eklenme_tarihi>2025-08-14 14:06:44</eklenme_tarihi>
     <siralam_tarihi>2026-09-16 13:38:32</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>19</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -40840,7 +40680,7 @@
     <barcode>isteburada_BKP9740</barcode>
     <eklenme_tarihi>2024-11-28 14:04:15</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:39:41</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>6</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -41180,7 +41020,7 @@
     <barcode>isteburada_BYK3402</barcode>
     <eklenme_tarihi>2024-11-14 15:20:35</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:38:59</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>2</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -43599,7 +43439,7 @@
     <barcode>isteburada_BKO10591</barcode>
     <eklenme_tarihi>2025-09-16 13:13:06</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:32:45</siralam_tarihi>
-    <miktar>61</miktar>
+    <miktar>60</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -43662,7 +43502,7 @@
     <barcode>isteburada_BKO10587</barcode>
     <eklenme_tarihi>2025-09-16 13:12:45</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:32:40</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>24</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -43836,7 +43676,7 @@
     <barcode>isteburada_BKO10584</barcode>
     <eklenme_tarihi>2025-09-16 13:12:27</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:32:35</siralam_tarihi>
-    <miktar>101</miktar>
+    <miktar>100</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -44791,7 +44631,7 @@
     <barcode>isteburada_BKP11222</barcode>
     <eklenme_tarihi>2025-09-10 17:07:17</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:31:58</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>14</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -44987,7 +44827,7 @@
     <barcode>isteburada_BYK3874</barcode>
     <eklenme_tarihi>2025-09-22 14:13:50</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:31:40</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -45089,7 +44929,7 @@
     <barcode>isteburada_BYK3864</barcode>
     <eklenme_tarihi>2025-09-22 14:13:23</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:31:34</siralam_tarihi>
-    <miktar>49</miktar>
+    <miktar>50</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -45725,7 +45565,7 @@
     <barcode>isteburada_BKP11355</barcode>
     <eklenme_tarihi>2025-11-11 09:29:29</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:31:01</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>8</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -47223,7 +47063,7 @@
     <barcode>isteburada_BYK3979</barcode>
     <eklenme_tarihi>2026-02-12 11:34:48</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:29:27</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>4</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -47508,7 +47348,7 @@
     <barcode>isteburada_BYK4236</barcode>
     <eklenme_tarihi>2026-08-05 12:35:56</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:28:57</siralam_tarihi>
-    <miktar>39</miktar>
+    <miktar>38</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -47609,7 +47449,7 @@
     <barcode>isteburada_BYK4232</barcode>
     <eklenme_tarihi>2026-08-05 10:10:10</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:28:52</siralam_tarihi>
-    <miktar>58</miktar>
+    <miktar>54</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -48167,7 +48007,7 @@
     <barcode>isteburada_BYK4221</barcode>
     <eklenme_tarihi>2026-08-05 09:11:08</eklenme_tarihi>
     <siralam_tarihi>2026-09-12 13:28:38</siralam_tarihi>
-    <miktar>67</miktar>
+    <miktar>66</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -48640,7 +48480,7 @@
     <barcode>isteburada_BYK2706</barcode>
     <eklenme_tarihi>2023-07-25 09:18:53</eklenme_tarihi>
     <siralam_tarihi>2026-09-09 14:51:44</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -48666,7 +48506,7 @@
     <barcode>isteburada_BYK2321</barcode>
     <eklenme_tarihi>2022-05-13 13:26:23</eklenme_tarihi>
     <siralam_tarihi>2026-09-09 14:51:43</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>0</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -48693,7 +48533,7 @@
     <barcode>isteburada_BB4119</barcode>
     <eklenme_tarihi>2021-11-23 10:42:00</eklenme_tarihi>
     <siralam_tarihi>2026-09-09 14:51:37</siralam_tarihi>
-    <miktar>57</miktar>
+    <miktar>56</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -48745,7 +48585,7 @@
     <barcode>isteburada_BKO9149</barcode>
     <eklenme_tarihi>2024-09-05 13:38:18</eklenme_tarihi>
     <siralam_tarihi>2026-09-09 14:51:24</siralam_tarihi>
-    <miktar>34</miktar>
+    <miktar>28</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -48773,7 +48613,7 @@
     <barcode>isteburada_BKO9150</barcode>
     <eklenme_tarihi>2024-09-05 13:38:22</eklenme_tarihi>
     <siralam_tarihi>2026-09-09 14:51:12</siralam_tarihi>
-    <miktar>62</miktar>
+    <miktar>57</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -49085,7 +48925,7 @@
     <barcode>isteburada_BYK4313</barcode>
     <eklenme_tarihi>2026-09-02 09:30:19</eklenme_tarihi>
     <siralam_tarihi>2026-09-02 09:30:19</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>2</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -49370,7 +49210,7 @@
     <barcode>isteburada_BYK4308</barcode>
     <eklenme_tarihi>2026-09-02 09:29:47</eklenme_tarihi>
     <siralam_tarihi>2026-09-02 09:29:47</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>17</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -53237,7 +53077,7 @@
     <barcode>isteburada_BKP12142</barcode>
     <eklenme_tarihi>2026-08-27 15:49:51</eklenme_tarihi>
     <siralam_tarihi>2026-08-27 15:49:51</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>4</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -55524,7 +55364,7 @@
     <barcode>isteburada_BKP12117</barcode>
     <eklenme_tarihi>2026-08-26 12:01:16</eklenme_tarihi>
     <siralam_tarihi>2026-08-26 12:01:16</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>5</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -55646,7 +55486,7 @@
     <barcode>isteburada_BKP11943</barcode>
     <eklenme_tarihi>2026-07-14 09:38:53</eklenme_tarihi>
     <siralam_tarihi>2026-08-26 10:33:49</siralam_tarihi>
-    <miktar>17</miktar>
+    <miktar>16</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -55830,7 +55670,7 @@
     <barcode>isteburada_BKP12112</barcode>
     <eklenme_tarihi>2026-08-26 10:16:13</eklenme_tarihi>
     <siralam_tarihi>2026-08-26 10:16:13</siralam_tarihi>
-    <miktar>12</miktar>
+    <miktar>11</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -56347,7 +56187,7 @@
     <barcode>isteburada_BYK4294</barcode>
     <eklenme_tarihi>2026-08-25 10:36:47</eklenme_tarihi>
     <siralam_tarihi>2026-08-25 10:36:47</siralam_tarihi>
-    <miktar>7</miktar>
+    <miktar>6</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -57496,7 +57336,7 @@
     <barcode>isteburada_BYK4272</barcode>
     <eklenme_tarihi>2026-08-25 10:33:39</eklenme_tarihi>
     <siralam_tarihi>2026-08-25 10:33:39</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>18</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -57920,7 +57760,7 @@
     <barcode>isteburada_BYK4264</barcode>
     <eklenme_tarihi>2026-08-25 10:32:59</eklenme_tarihi>
     <siralam_tarihi>2026-08-25 10:32:59</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>26</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -58115,7 +57955,7 @@
     <barcode>isteburada_BYK3824</barcode>
     <eklenme_tarihi>2025-08-09 11:15:28</eklenme_tarihi>
     <siralam_tarihi>2026-08-22 16:24:43</siralam_tarihi>
-    <miktar>11</miktar>
+    <miktar>10</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -61048,7 +60888,7 @@
     <barcode>isteburada_BYK4260</barcode>
     <eklenme_tarihi>2026-08-17 13:27:25</eklenme_tarihi>
     <siralam_tarihi>2026-08-17 13:27:25</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>31</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -61766,7 +61606,7 @@
     <barcode>isteburada_BYK4246</barcode>
     <eklenme_tarihi>2026-08-17 11:52:34</eklenme_tarihi>
     <siralam_tarihi>2026-08-17 11:52:34</siralam_tarihi>
-    <miktar>21</miktar>
+    <miktar>22</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -61880,7 +61720,7 @@
     <barcode>isteburada_BYK4244</barcode>
     <eklenme_tarihi>2026-08-17 11:50:46</eklenme_tarihi>
     <siralam_tarihi>2026-08-17 11:50:46</siralam_tarihi>
-    <miktar>20</miktar>
+    <miktar>21</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -61938,7 +61778,7 @@
     <barcode>isteburada_BYK4242</barcode>
     <eklenme_tarihi>2026-08-17 11:47:50</eklenme_tarihi>
     <siralam_tarihi>2026-08-17 11:47:50</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>27</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -61995,7 +61835,7 @@
     <barcode>isteburada_BYK4241</barcode>
     <eklenme_tarihi>2026-08-17 11:46:38</eklenme_tarihi>
     <siralam_tarihi>2026-08-17 11:46:38</siralam_tarihi>
-    <miktar>21</miktar>
+    <miktar>19</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -62052,7 +61892,7 @@
     <barcode>isteburada_BYK4240</barcode>
     <eklenme_tarihi>2026-08-17 11:34:11</eklenme_tarihi>
     <siralam_tarihi>2026-08-17 11:34:11</siralam_tarihi>
-    <miktar>20</miktar>
+    <miktar>19</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -62652,7 +62492,7 @@
     <barcode>isteburada_BKP12062</barcode>
     <eklenme_tarihi>2026-08-14 10:48:57</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:48:57</siralam_tarihi>
-    <miktar>17</miktar>
+    <miktar>15</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -62999,7 +62839,7 @@
     <barcode>isteburada_BKP12053</barcode>
     <eklenme_tarihi>2026-08-14 10:48:15</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:48:15</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>7</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -63056,7 +62896,7 @@
     <barcode>isteburada_BKP12051</barcode>
     <eklenme_tarihi>2026-08-14 10:47:55</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:47:55</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>23</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -63170,7 +63010,7 @@
     <barcode>isteburada_BKP12049</barcode>
     <eklenme_tarihi>2026-08-14 10:47:49</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:47:49</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>11</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -63227,7 +63067,7 @@
     <barcode>isteburada_BKP12048</barcode>
     <eklenme_tarihi>2026-08-14 10:47:46</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:47:46</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>7</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -63284,7 +63124,7 @@
     <barcode>isteburada_BKP12047</barcode>
     <eklenme_tarihi>2026-08-14 10:47:44</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:47:44</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>14</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -63455,7 +63295,7 @@
     <barcode>isteburada_BKP12042</barcode>
     <eklenme_tarihi>2026-08-14 10:47:32</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:47:32</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>14</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -64333,7 +64173,7 @@
     <barcode>isteburada_BKP12026</barcode>
     <eklenme_tarihi>2026-08-14 10:46:48</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:46:48</siralam_tarihi>
-    <miktar>7</miktar>
+    <miktar>5</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -64391,7 +64231,7 @@
     <barcode>isteburada_BKP12022</barcode>
     <eklenme_tarihi>2026-08-14 10:46:30</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:46:30</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>0</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -64620,7 +64460,7 @@
     <barcode>isteburada_BKP12015</barcode>
     <eklenme_tarihi>2026-08-14 10:46:05</eklenme_tarihi>
     <siralam_tarihi>2026-08-14 10:46:05</siralam_tarihi>
-    <miktar>17</miktar>
+    <miktar>18</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -65135,7 +64975,7 @@
     <barcode>isteburada_EB3815</barcode>
     <eklenme_tarihi>2026-08-05 13:13:39</eklenme_tarihi>
     <siralam_tarihi>2026-08-05 13:13:39</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>21</miktar>
     <kategori>Erkek Bileklik</kategori>
     <AnaKategori>Erkek|Erkek Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -65209,7 +65049,7 @@
     <barcode>isteburada_BKO11195</barcode>
     <eklenme_tarihi>2026-08-03 15:40:06</eklenme_tarihi>
     <siralam_tarihi>2026-08-04 20:32:17</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>22</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -65266,7 +65106,7 @@
     <barcode>isteburada_BKO11194</barcode>
     <eklenme_tarihi>2026-08-03 15:40:04</eklenme_tarihi>
     <siralam_tarihi>2026-08-04 20:32:16</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>13</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -65323,7 +65163,7 @@
     <barcode>isteburada_BKO11191</barcode>
     <eklenme_tarihi>2026-08-03 15:39:57</eklenme_tarihi>
     <siralam_tarihi>2026-08-04 20:32:12</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>9</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -65608,7 +65448,7 @@
     <barcode>isteburada_BKO11177</barcode>
     <eklenme_tarihi>2026-08-03 15:39:01</eklenme_tarihi>
     <siralam_tarihi>2026-08-04 20:30:40</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>16</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -65665,7 +65505,7 @@
     <barcode>isteburada_BKO11176</barcode>
     <eklenme_tarihi>2026-08-03 15:38:56</eklenme_tarihi>
     <siralam_tarihi>2026-08-04 20:30:39</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>11</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -65950,7 +65790,7 @@
     <barcode>isteburada_BB6967</barcode>
     <eklenme_tarihi>2025-05-27 09:25:07</eklenme_tarihi>
     <siralam_tarihi>2026-08-04 14:28:45</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>23</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -68144,7 +67984,7 @@
     <barcode>isteburada_BB8809</barcode>
     <eklenme_tarihi>2026-07-24 08:28:34</eklenme_tarihi>
     <siralam_tarihi>2026-07-24 08:28:34</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>1</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -68205,7 +68045,7 @@
     <barcode>isteburada_BB8808</barcode>
     <eklenme_tarihi>2026-07-24 08:28:31</eklenme_tarihi>
     <siralam_tarihi>2026-07-24 08:28:31</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>0</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -68901,7 +68741,7 @@
     <barcode>isteburada_BB8759</barcode>
     <eklenme_tarihi>2026-07-23 11:48:19</eklenme_tarihi>
     <siralam_tarihi>2026-07-23 11:48:19</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -68950,67 +68790,6 @@
       <filtre>
         <name>Renk</name>
         <value>Beyaz</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Bilekliğin zinciri 316L çeliktir kararmaz paslanmaz.- Sadece bilekliği çeliktir. Objeler çelik değildir.- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
-  </Urun>
-  <Urun>
-    <adi>Ay Yıldız ve Kalp Model Mavi Charmlı Kadın Bileklik</adi>
-    <stok_kodu>BB8758</stok_kodu>
-    <product_id/>
-    <id>6a61e35f018565a75602b996</id>
-    <barcode>isteburada_BB8758</barcode>
-    <eklenme_tarihi>2026-07-23 11:48:15</eklenme_tarihi>
-    <siralam_tarihi>2026-07-23 11:48:15</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Bayan Bileklik</kategori>
-    <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/6a61e35f018565a75602b996-ce8aaf18-174c-47e6-9bf1-c638b295ec7f.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>199.9</son_kullanici>
-      <bayi_fiyati>79.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Çelik</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Mavi</value>
       </filtre>
     </filtreler>
     <aciklama>- Bilekliğin zinciri 316L çeliktir kararmaz paslanmaz.- Sadece bilekliği çeliktir. Objeler çelik değildir.- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
@@ -69572,7 +69351,7 @@
     <barcode>isteburada_BB8747</barcode>
     <eklenme_tarihi>2026-07-23 11:46:51</eklenme_tarihi>
     <siralam_tarihi>2026-07-23 11:46:51</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>3</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -70426,7 +70205,7 @@
     <barcode>isteburada_BB8731</barcode>
     <eklenme_tarihi>2026-07-23 11:45:01</eklenme_tarihi>
     <siralam_tarihi>2026-07-23 11:45:01</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>5</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -70731,7 +70510,7 @@
     <barcode>isteburada_BB8725</barcode>
     <eklenme_tarihi>2026-07-23 10:09:25</eklenme_tarihi>
     <siralam_tarihi>2026-07-23 10:09:25</siralam_tarihi>
-    <miktar>11</miktar>
+    <miktar>10</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -70792,7 +70571,7 @@
     <barcode>isteburada_BB8724</barcode>
     <eklenme_tarihi>2026-07-23 10:09:18</eklenme_tarihi>
     <siralam_tarihi>2026-07-23 10:09:18</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>3</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -74764,7 +74543,7 @@
     <barcode>isteburada_BB8827</barcode>
     <eklenme_tarihi>2026-07-14 10:41:42</eklenme_tarihi>
     <siralam_tarihi>2026-07-14 10:41:42</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>8</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -75555,7 +75334,7 @@
     <barcode>isteburada_BYK2341</barcode>
     <eklenme_tarihi>2022-05-26 09:10:44</eklenme_tarihi>
     <siralam_tarihi>2026-07-10 14:16:09</siralam_tarihi>
-    <miktar>45</miktar>
+    <miktar>44</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -75580,7 +75359,7 @@
     <barcode>isteburada_BYK2342</barcode>
     <eklenme_tarihi>2022-05-26 09:10:47</eklenme_tarihi>
     <siralam_tarihi>2026-07-10 14:15:43</siralam_tarihi>
-    <miktar>69</miktar>
+    <miktar>68</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -76168,7 +75947,7 @@
     <barcode>isteburada_BKO11133</barcode>
     <eklenme_tarihi>2026-07-07 15:20:37</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 17:59:39</siralam_tarihi>
-    <miktar>27</miktar>
+    <miktar>26</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -76716,59 +76495,6 @@
     <aciklama>-Ürünümüz pirinç materyalden üretilmiştir.-Doğru ve özenli kullanımda kararma ve renk değişimi yapmaz.-Ürününüzün formunu ve rengini uzun süre koruyabilmesi için parfüm, su ve kimyasal maddelerle temasından kaçınmanızı öneririz.-Ayrıca her cilt yapısının takı kullanımına tepkisi farklı olabileceği unutulmamalıdır.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
   </Urun>
   <Urun>
-    <adi>Gümüş Renk Zirkon Taşlı Tifani Model Kadın Kelepçe Bileklik</adi>
-    <stok_kodu>BB8632</stok_kodu>
-    <product_id/>
-    <id>6a4cfc58f783ee7b3508e167</id>
-    <barcode>isteburada_BB8632</barcode>
-    <eklenme_tarihi>2026-07-07 15:17:12</eklenme_tarihi>
-    <siralam_tarihi>2026-07-08 17:59:19</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Bayan Bileklik</kategori>
-    <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1783501966_42c4caff_BB8632.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>399.9</son_kullanici>
-      <bayi_fiyati>209.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Gümüş Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Gümüş</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Ürün materyali pirinçtir.- Dikkatli kullanımda kararma, renk atma olmaz.- Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
-  </Urun>
-  <Urun>
     <adi>Gold Renk Zirkon Taşlı Tifani Model Kadın Kelepçe Bileklik</adi>
     <stok_kodu>BB8631</stok_kodu>
     <product_id/>
@@ -77289,7 +77015,7 @@
     <barcode>isteburada_BB8634</barcode>
     <eklenme_tarihi>2026-07-07 15:16:05</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 17:58:59</siralam_tarihi>
-    <miktar>0</miktar>
+    <miktar>1</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -77508,7 +77234,7 @@
     <barcode>isteburada_BKP11933</barcode>
     <eklenme_tarihi>2026-07-07 15:07:52</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 17:58:43</siralam_tarihi>
-    <miktar>11</miktar>
+    <miktar>10</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -79024,7 +78750,7 @@
     <barcode>isteburada_BKP11907</barcode>
     <eklenme_tarihi>2026-07-07 15:07:36</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 17:57:59</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>1</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -79237,7 +78963,7 @@
     <barcode>isteburada_BKO7567</barcode>
     <eklenme_tarihi>2023-09-04 14:22:51</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 12:38:23</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>20</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -79262,7 +78988,7 @@
     <barcode>isteburada_BKO7566</barcode>
     <eklenme_tarihi>2023-09-04 14:22:45</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 12:38:23</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>9</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -79287,7 +79013,7 @@
     <barcode>isteburada_BKO7973</barcode>
     <eklenme_tarihi>2023-12-13 14:17:27</eklenme_tarihi>
     <siralam_tarihi>2026-07-08 11:45:46</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>19</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -79469,7 +79195,7 @@
     <barcode>isteburada_BKP11528</barcode>
     <eklenme_tarihi>2025-12-27 08:53:09</eklenme_tarihi>
     <siralam_tarihi>2026-07-01 09:51:03</siralam_tarihi>
-    <miktar>47</miktar>
+    <miktar>49</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -79608,7 +79334,7 @@
     <barcode>isteburada_BKP11642</barcode>
     <eklenme_tarihi>2026-02-17 13:14:54</eklenme_tarihi>
     <siralam_tarihi>2026-06-30 11:07:26</siralam_tarihi>
-    <miktar>217</miktar>
+    <miktar>216</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -81631,7 +81357,7 @@
     <barcode>isteburada_BKP11738</barcode>
     <eklenme_tarihi>2026-04-08 10:45:36</eklenme_tarihi>
     <siralam_tarihi>2026-06-13 11:23:01</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>25</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -81658,7 +81384,7 @@
     <barcode>isteburada_BKP11754</barcode>
     <eklenme_tarihi>2026-04-08 10:47:33</eklenme_tarihi>
     <siralam_tarihi>2026-06-13 10:59:23</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>28</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -82825,7 +82551,7 @@
     <barcode>isteburada_SN773</barcode>
     <eklenme_tarihi>2026-06-10 14:00:40</eklenme_tarihi>
     <siralam_tarihi>2026-06-10 14:00:40</siralam_tarihi>
-    <miktar>31</miktar>
+    <miktar>30</miktar>
     <kategori>Şahmeran</kategori>
     <AnaKategori>Kadın|Şahmeran|</AnaKategori>
     <kdv>20</kdv>
@@ -83379,69 +83105,6 @@
       <filtre>
         <name>Materyal</name>
         <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-    </filtreler>
-    <aciklama>-Ürünümüz pirinç materyalden üretilmiştir.-Uzunluk 45 cm dir.-Doğru ve özenli kullanımda kararma ve renk değişimi yapmaz.-Ürününüzün formunu ve rengini uzun süre koruyabilmesi için parfüm, su ve kimyasal maddelerle temasından kaçınmanızı öneririz.-Ayrıca her cilt yapısının takı kullanımına tepkisi farklı olabileceği unutulmamalıdır.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
-  </Urun>
-  <Urun>
-    <adi>Pirinç Gümüş Renk Kalp Ritmi Model Kadın Kolye</adi>
-    <stok_kodu>BKO11123</stok_kodu>
-    <product_id/>
-    <id>6a29516745892b74d50db714</id>
-    <barcode>isteburada_BKO11123</barcode>
-    <eklenme_tarihi>2026-06-10 13:58:31</eklenme_tarihi>
-    <siralam_tarihi>2026-06-10 13:58:31</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Kolye</kategori>
-    <AnaKategori>Kadın|Kolye|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/6a29516745892b74d50db714-57474709-56f9-4dd8-b159-ba6775a5f248.jpg</resim1>
-      <resim2>https://app.ebijuteri.com/storage/files/uploads/pimg/1781190079_ffc780c9_BKO11123.jpg</resim2>
-      <resim3>https://app.ebijuteri.com/storage/files/uploads/pimg/1781190079_2b970853_BKO11123-2.jpg</resim3>
-    </resim>
-    <fiyat>
-      <son_kullanici>249.9</son_kullanici>
-      <bayi_fiyati>134.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Gümüş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Gümüş Kaplama</value>
       </filtre>
       <filtre>
         <name>Materyal</name>
@@ -85012,7 +84675,7 @@
     <barcode>isteburada_BKO9004</barcode>
     <eklenme_tarihi>2024-08-22 14:57:35</eklenme_tarihi>
     <siralam_tarihi>2026-06-09 11:28:13</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>5</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -85039,7 +84702,7 @@
     <barcode>isteburada_BKO9002</barcode>
     <eklenme_tarihi>2024-08-22 14:57:30</eklenme_tarihi>
     <siralam_tarihi>2026-06-09 11:27:17</siralam_tarihi>
-    <miktar>29</miktar>
+    <miktar>28</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -85066,7 +84729,7 @@
     <barcode>isteburada_BKO11105</barcode>
     <eklenme_tarihi>2026-06-08 16:47:31</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 16:47:31</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>3</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -85281,7 +84944,7 @@
     <barcode>isteburada_BKO11097</barcode>
     <eklenme_tarihi>2026-06-08 14:06:28</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:06:28</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>22</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -85407,7 +85070,7 @@
     <barcode>isteburada_BKO11095</barcode>
     <eklenme_tarihi>2026-06-08 14:06:19</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:06:19</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>16</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -85717,7 +85380,7 @@
     <barcode>isteburada_BKO11089</barcode>
     <eklenme_tarihi>2026-06-08 14:05:45</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:05:45</siralam_tarihi>
-    <miktar>32</miktar>
+    <miktar>30</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -86087,68 +85750,6 @@
     <aciklama>-Ürün zinciri 316L kalite paslanmaz çelikten üretilmiştir.-Zincir uzunluğu 45 cm'dir.-Kararmaya ve paslanmaya karşı yüksek dirençlidir.-Ürününüzü uzun süre ilk günkü görünümüyle kullanabilmeniz için kimyasal maddelerden uzak tutmanızı ve özenle kullanmanızı tavsiye ederiz.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
   </Urun>
   <Urun>
-    <adi>316L Çelik Zincir Gold Renk 4 Yapraklı Yonca Model Kadın Kolye</adi>
-    <stok_kodu>BKO11080</stok_kodu>
-    <product_id/>
-    <id>6a26afdcb4aa4c1718055074</id>
-    <barcode>isteburada_BKO11080</barcode>
-    <eklenme_tarihi>2026-06-08 14:04:44</eklenme_tarihi>
-    <siralam_tarihi>2026-06-08 14:04:44</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Kolye</kategori>
-    <AnaKategori>Kadın|Kolye|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/6a26afdcb4aa4c1718055074-fb38c267-fd58-46e0-a7c9-2c86a402eb18.jpg</resim1>
-      <resim2>https://app.ebijuteri.com/storage/files/uploads/pimg/1780929492_41b0c785_BKO11080.jpg</resim2>
-    </resim>
-    <fiyat>
-      <son_kullanici>179.9</son_kullanici>
-      <bayi_fiyati>59.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Çelik</value>
-      </filtre>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-    </filtreler>
-    <aciklama>-Ürün zinciri 316L kalite paslanmaz çelikten üretilmiştir.-Zincir uzunluğu 45 cm'dir.-Kararmaya ve paslanmaya karşı yüksek dirençlidir.-Ürününüzü uzun süre ilk günkü görünümüyle kullanabilmeniz için kimyasal maddelerden uzak tutmanızı ve özenle kullanmanızı tavsiye ederiz.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
-  </Urun>
-  <Urun>
     <adi>316L Çelik Zincir Gümüş Renk Yonca Model Kadın Kolye</adi>
     <stok_kodu>BKO11079</stok_kodu>
     <product_id/>
@@ -86258,7 +85859,7 @@
     <barcode>isteburada_BKO11077</barcode>
     <eklenme_tarihi>2026-06-08 14:04:20</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:04:20</siralam_tarihi>
-    <miktar>51</miktar>
+    <miktar>49</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -86384,7 +85985,7 @@
     <barcode>isteburada_BKO11071</barcode>
     <eklenme_tarihi>2026-06-08 14:03:25</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:03:25</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>7</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -86447,7 +86048,7 @@
     <barcode>isteburada_BKO11070</barcode>
     <eklenme_tarihi>2026-06-08 14:03:16</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:03:16</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>1</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -86510,7 +86111,7 @@
     <barcode>isteburada_BKO11068</barcode>
     <eklenme_tarihi>2026-06-08 14:02:57</eklenme_tarihi>
     <siralam_tarihi>2026-06-08 14:02:57</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>1</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -86764,7 +86365,7 @@
     <barcode>isteburada_BR489</barcode>
     <eklenme_tarihi>2026-05-13 16:54:06</eklenme_tarihi>
     <siralam_tarihi>2026-05-13 16:54:06</siralam_tarihi>
-    <miktar>21</miktar>
+    <miktar>23</miktar>
     <kategori>Broş</kategori>
     <AnaKategori>Kadın|Broş|</AnaKategori>
     <kdv>20</kdv>
@@ -86789,7 +86390,7 @@
     <barcode>isteburada_BR488</barcode>
     <eklenme_tarihi>2026-05-13 16:54:03</eklenme_tarihi>
     <siralam_tarihi>2026-05-13 16:54:03</siralam_tarihi>
-    <miktar>21</miktar>
+    <miktar>23</miktar>
     <kategori>Broş</kategori>
     <AnaKategori>Kadın|Broş|</AnaKategori>
     <kdv>20</kdv>
@@ -86817,7 +86418,7 @@
     <barcode>isteburada_BR487</barcode>
     <eklenme_tarihi>2026-05-13 16:54:00</eklenme_tarihi>
     <siralam_tarihi>2026-05-13 16:54:00</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>24</miktar>
     <kategori>Broş</kategori>
     <AnaKategori>Kadın|Broş|</AnaKategori>
     <kdv>20</kdv>
@@ -86923,7 +86524,7 @@
     <barcode>isteburada_BR483</barcode>
     <eklenme_tarihi>2026-05-13 16:53:48</eklenme_tarihi>
     <siralam_tarihi>2026-05-13 16:53:48</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>20</miktar>
     <kategori>Broş</kategori>
     <AnaKategori>Kadın|Broş|</AnaKategori>
     <kdv>20</kdv>
@@ -90537,7 +90138,7 @@
     <barcode>isteburada_BYK4202</barcode>
     <eklenme_tarihi>2026-05-08 11:25:37</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:25:37</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>14</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -90594,7 +90195,7 @@
     <barcode>isteburada_BYK4201</barcode>
     <eklenme_tarihi>2026-05-08 11:25:34</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:25:34</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -90651,7 +90252,7 @@
     <barcode>isteburada_BYK4200</barcode>
     <eklenme_tarihi>2026-05-08 11:25:31</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:25:31</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -90696,63 +90297,6 @@
       <filtre>
         <name>Renk</name>
         <value>Gümüş</value>
-      </filtre>
-    </filtreler>
-    <aciklama>-&amp;nbsp;Beden:&amp;nbsp;Yüzük ölçüsü ayarlanabilir modeldir. Bu nedenle her ölçüye uygun ayarlanabilir.-Materyal: Ürün materyali pirinçtir.-Dayanıklılık: Doğru ve özenli kullanımda kararma ve renk solmasına karşı dirençlidir.-Kullanım Önerisi: Ürününüzün ışıltısını ve kaplama kalitesini uzun yıllar koruyabilmesi için parfüm, su, deterjan ve kimyasal maddelerle doğrudan temasından kaçınmanızı öneririz.-Cilt Uyarısı: Her cilt yapısının metal ve kaplamalara vereceği tepki (pH değerine bağlı olarak) farklılık gösterebilir.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
-  </Urun>
-  <Urun>
-    <adi>Pirinç Gold Renk Kutup Yıldızı Model Zirkon Taşlı Kadın Yüzük</adi>
-    <stok_kodu>BYK4199</stok_kodu>
-    <product_id/>
-    <id>69fdac059fad4871c70aff24</id>
-    <barcode>isteburada_BYK4199</barcode>
-    <eklenme_tarihi>2026-05-08 11:25:25</eklenme_tarihi>
-    <siralam_tarihi>2026-05-08 11:25:25</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Bayan Yüzük ve Kombinler</kategori>
-    <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1778244415_72c2f65d_BYK4199.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>159.9</son_kullanici>
-      <bayi_fiyati>74.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
       </filtre>
     </filtreler>
     <aciklama>-&amp;nbsp;Beden:&amp;nbsp;Yüzük ölçüsü ayarlanabilir modeldir. Bu nedenle her ölçüye uygun ayarlanabilir.-Materyal: Ürün materyali pirinçtir.-Dayanıklılık: Doğru ve özenli kullanımda kararma ve renk solmasına karşı dirençlidir.-Kullanım Önerisi: Ürününüzün ışıltısını ve kaplama kalitesini uzun yıllar koruyabilmesi için parfüm, su, deterjan ve kimyasal maddelerle doğrudan temasından kaçınmanızı öneririz.-Cilt Uyarısı: Her cilt yapısının metal ve kaplamalara vereceği tepki (pH değerine bağlı olarak) farklılık gösterebilir.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
@@ -91050,7 +90594,7 @@
     <barcode>isteburada_BYK4193</barcode>
     <eklenme_tarihi>2026-05-08 11:25:03</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:25:03</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>5</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -91221,7 +90765,7 @@
     <barcode>isteburada_BYK4190</barcode>
     <eklenme_tarihi>2026-05-08 11:24:53</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:24:53</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>15</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -91278,7 +90822,7 @@
     <barcode>isteburada_BYK4189</barcode>
     <eklenme_tarihi>2026-05-08 11:24:49</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:24:49</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>0</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -91392,7 +90936,7 @@
     <barcode>isteburada_BYK4185</barcode>
     <eklenme_tarihi>2026-05-08 11:24:36</eklenme_tarihi>
     <siralam_tarihi>2026-05-08 11:24:36</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>3</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -92257,7 +91801,7 @@
     <barcode>isteburada_BKP11479</barcode>
     <eklenme_tarihi>2025-12-15 17:55:02</eklenme_tarihi>
     <siralam_tarihi>2026-05-07 14:12:46</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>20</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -92332,7 +91876,7 @@
     <barcode>isteburada_BKP11473</barcode>
     <eklenme_tarihi>2025-12-15 17:54:47</eklenme_tarihi>
     <siralam_tarihi>2026-05-07 14:12:33</siralam_tarihi>
-    <miktar>12</miktar>
+    <miktar>13</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -92952,7 +92496,7 @@
     <barcode>isteburada_BKP11788</barcode>
     <eklenme_tarihi>2026-04-30 17:42:49</eklenme_tarihi>
     <siralam_tarihi>2026-04-30 17:42:49</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>27</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -94485,7 +94029,7 @@
     <barcode>isteburada_BB8447</barcode>
     <eklenme_tarihi>2026-04-30 17:35:34</eklenme_tarihi>
     <siralam_tarihi>2026-04-30 17:35:34</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>17</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -94542,7 +94086,7 @@
     <barcode>isteburada_BB8446</barcode>
     <eklenme_tarihi>2026-04-30 17:35:32</eklenme_tarihi>
     <siralam_tarihi>2026-04-30 17:35:32</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>7</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -95457,7 +95001,7 @@
     <barcode>isteburada_BKP11760</barcode>
     <eklenme_tarihi>2026-04-27 11:02:21</eklenme_tarihi>
     <siralam_tarihi>2026-04-27 11:02:21</siralam_tarihi>
-    <miktar>52</miktar>
+    <miktar>51</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -95515,7 +95059,7 @@
     <barcode>isteburada_BKP11759</barcode>
     <eklenme_tarihi>2026-04-27 11:02:18</eklenme_tarihi>
     <siralam_tarihi>2026-04-27 11:02:18</siralam_tarihi>
-    <miktar>39</miktar>
+    <miktar>38</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -95631,7 +95175,7 @@
     <barcode>isteburada_BKP11757</barcode>
     <eklenme_tarihi>2026-04-27 11:02:02</eklenme_tarihi>
     <siralam_tarihi>2026-04-27 11:02:02</siralam_tarihi>
-    <miktar>99</miktar>
+    <miktar>98</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -95764,7 +95308,7 @@
     <barcode>isteburada_BKO10866</barcode>
     <eklenme_tarihi>2026-01-23 14:25:07</eklenme_tarihi>
     <siralam_tarihi>2026-04-21 16:27:24</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>0</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -96137,7 +95681,7 @@
     <barcode>isteburada_BYK4173</barcode>
     <eklenme_tarihi>2026-04-14 12:47:07</eklenme_tarihi>
     <siralam_tarihi>2026-04-14 12:47:07</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>21</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -96190,7 +95734,7 @@
     <barcode>isteburada_BYK4172</barcode>
     <eklenme_tarihi>2026-04-14 12:47:07</eklenme_tarihi>
     <siralam_tarihi>2026-04-14 12:47:07</siralam_tarihi>
-    <miktar>28</miktar>
+    <miktar>27</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -96988,7 +96532,7 @@
     <barcode>isteburada_BKO11044</barcode>
     <eklenme_tarihi>2026-04-14 12:39:21</eklenme_tarihi>
     <siralam_tarihi>2026-04-14 12:39:21</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>17</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -98078,7 +97622,7 @@
     <barcode>isteburada_BB8382</barcode>
     <eklenme_tarihi>2026-04-14 12:28:54</eklenme_tarihi>
     <siralam_tarihi>2026-04-14 12:28:54</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>8</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -98659,7 +98203,7 @@
     <barcode>isteburada_BKP11748</barcode>
     <eklenme_tarihi>2026-04-08 10:46:53</eklenme_tarihi>
     <siralam_tarihi>2026-04-08 10:46:53</siralam_tarihi>
-    <miktar>3</miktar>
+    <miktar>2</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -98796,7 +98340,7 @@
     <barcode>isteburada_BYK2617</barcode>
     <eklenme_tarihi>2023-06-20 13:46:13</eklenme_tarihi>
     <siralam_tarihi>2026-04-06 15:21:18</siralam_tarihi>
-    <miktar>85</miktar>
+    <miktar>82</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -98821,7 +98365,7 @@
     <barcode>isteburada_BKO10890</barcode>
     <eklenme_tarihi>2026-01-23 14:27:59</eklenme_tarihi>
     <siralam_tarihi>2026-04-04 12:27:01</siralam_tarihi>
-    <miktar>71</miktar>
+    <miktar>69</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -99211,7 +98755,7 @@
     <barcode>isteburada_BB8380</barcode>
     <eklenme_tarihi>2026-04-01 13:43:29</eklenme_tarihi>
     <siralam_tarihi>2026-04-01 13:43:29</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>3</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -101957,59 +101501,6 @@
     <aciklama>- Ürün materyali pirinçtir.- Dikkatli kullanımda kararma, renk atma olmaz.- Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
   </Urun>
   <Urun>
-    <adi>316L Çelik Gold Renk Ayetel Kürsi Yazılı Bileklik</adi>
-    <stok_kodu>BB8370</stok_kodu>
-    <product_id/>
-    <id>69c7babbd4fc612dff06e9f2</id>
-    <barcode>isteburada_BB8370</barcode>
-    <eklenme_tarihi>2026-03-28 12:25:47</eklenme_tarihi>
-    <siralam_tarihi>2026-03-28 12:25:47</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Bayan Bileklik</kategori>
-    <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1774697544_BB8370.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>279.9</son_kullanici>
-      <bayi_fiyati>79.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Materyal</name>
-        <value>Çelik</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Ürün tipi 316L çeliktir kararmaz paslanmaz.- Ürün kullanımı hassasiyetini göz önünde bulundurunuz.- Sağlıklı ve mutlu günlerde kullanmanız&amp;nbsp;dileğiyle…</aciklama>
-  </Urun>
-  <Urun>
     <adi>Yonca Model Zirkon Taşlı Gümüş Renk Asansörlü Su Yolu Bileklik</adi>
     <stok_kodu>BB8243</stok_kodu>
     <product_id/>
@@ -102655,7 +102146,7 @@
     <barcode>isteburada_BB4117</barcode>
     <eklenme_tarihi>2021-11-23 10:41:53</eklenme_tarihi>
     <siralam_tarihi>2026-03-25 12:54:33</siralam_tarihi>
-    <miktar>28</miktar>
+    <miktar>27</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -103262,7 +102753,7 @@
     <barcode>isteburada_BKP11456</barcode>
     <eklenme_tarihi>2025-12-04 11:10:34</eklenme_tarihi>
     <siralam_tarihi>2026-03-11 06:08:49</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>15</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -104020,7 +103511,7 @@
     <barcode>isteburada_BYK3329</barcode>
     <eklenme_tarihi>2024-10-11 14:56:45</eklenme_tarihi>
     <siralam_tarihi>2026-02-24 09:28:00</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>4</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -105043,52 +104534,6 @@
     <aciklama>- Ürün materyali pirinçtir.&amp;nbsp;- Ürünlerin özelliklerini kaybetmeden daha uzun süre kullanılabilmesi için, parfüm, su, deterjan, dezenfektan gibi sıvı kimyasallardan uzak tutularak kullanılması tavsiye edilir. Dikkatli kullanımda kararma yapmaz.- Su parfüm gibi etmenlere maruz kalmadığı sürece ürünlerimizde kararma, bozulma olmaz. Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle&amp;nbsp;</aciklama>
   </Urun>
   <Urun>
-    <adi>316L Çelik Zincir Gümüş Renk Oval Tasarımlı Güneş Kolye</adi>
-    <stok_kodu>BKO8663</stok_kodu>
-    <product_id/>
-    <id>6656eafc21b509b9ed082b12</id>
-    <barcode>isteburada_BKO8663</barcode>
-    <eklenme_tarihi>2024-05-29 10:44:44</eklenme_tarihi>
-    <siralam_tarihi>2026-02-24 09:23:40</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Kolye</kategori>
-    <AnaKategori>Kadın|Kolye|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1716981662_BKO8663-1.jpg</resim1>
-      <resim2>https://app.ebijuteri.com/storage/files/uploads/pimg/1716981662_BKO8663-2.jpg</resim2>
-    </resim>
-    <fiyat>
-      <son_kullanici>179.9</son_kullanici>
-      <bayi_fiyati>65.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Materyal</name>
-        <value>Çelik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Gümüş</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Taşlı</value>
-      </filtre>
-      <filtre>
-        <name>Taş Cinsi</name>
-        <value>Zirkon Taş</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Ürün tipi 316L çeliktir kararmaz paslanmaz.Zincir uzunluğu 45cm’dir.- Sağlıklı ve mutlu günlerde kullanmanız&amp;nbsp;dileğiyle…&amp;nbsp;</aciklama>
-  </Urun>
-  <Urun>
     <adi>316L Çelik Gold Renk Beyaz Bubble Kalp Tasarımlı Şahmeran</adi>
     <stok_kodu>SN576</stok_kodu>
     <product_id/>
@@ -105651,7 +105096,7 @@
     <barcode>isteburada_BKP8063</barcode>
     <eklenme_tarihi>2023-11-14 14:50:48</eklenme_tarihi>
     <siralam_tarihi>2026-02-24 09:20:49</siralam_tarihi>
-    <miktar>20</miktar>
+    <miktar>22</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -106119,7 +105564,7 @@
     <barcode>isteburada_BYK1739</barcode>
     <eklenme_tarihi>2021-04-22 10:21:51</eklenme_tarihi>
     <siralam_tarihi>2026-02-24 09:19:21</siralam_tarihi>
-    <miktar>39</miktar>
+    <miktar>36</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -106169,7 +105614,7 @@
     <barcode>isteburada_BYK1740</barcode>
     <eklenme_tarihi>2021-04-22 10:22:39</eklenme_tarihi>
     <siralam_tarihi>2026-02-24 09:19:14</siralam_tarihi>
-    <miktar>47</miktar>
+    <miktar>45</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -106332,7 +105777,7 @@
     <barcode>isteburada_BKP11646</barcode>
     <eklenme_tarihi>2026-02-17 13:15:14</eklenme_tarihi>
     <siralam_tarihi>2026-02-17 13:15:14</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>15</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -106860,7 +106305,7 @@
     <barcode>isteburada_BYK4153</barcode>
     <eklenme_tarihi>2026-02-12 12:02:36</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 12:02:36</siralam_tarihi>
-    <miktar>26</miktar>
+    <miktar>25</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -107255,7 +106700,7 @@
     <barcode>isteburada_BYK4135</barcode>
     <eklenme_tarihi>2026-02-12 12:01:22</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 12:01:22</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>13</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -107426,7 +106871,7 @@
     <barcode>isteburada_BYK4129</barcode>
     <eklenme_tarihi>2026-02-12 12:00:55</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 12:00:55</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>14</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -107540,7 +106985,7 @@
     <barcode>isteburada_BYK4127</barcode>
     <eklenme_tarihi>2026-02-12 12:00:47</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 12:00:47</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>13</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -107874,7 +107319,7 @@
     <barcode>isteburada_BYK4117</barcode>
     <eklenme_tarihi>2026-02-12 12:00:01</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 12:00:01</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>24</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -108489,7 +107934,7 @@
     <barcode>isteburada_BYK4089</barcode>
     <eklenme_tarihi>2026-02-12 11:55:13</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:55:13</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -108823,7 +108268,7 @@
     <barcode>isteburada_BYK4080</barcode>
     <eklenme_tarihi>2026-02-12 11:50:01</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:50:01</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>26</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -109165,7 +108610,7 @@
     <barcode>isteburada_BYK4072</barcode>
     <eklenme_tarihi>2026-02-12 11:49:02</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:49:02</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>8</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -109222,7 +108667,7 @@
     <barcode>isteburada_BYK4071</barcode>
     <eklenme_tarihi>2026-02-12 11:48:54</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:48:54</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>0</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -110769,7 +110214,7 @@
     <barcode>isteburada_BYK4018</barcode>
     <eklenme_tarihi>2026-02-12 11:39:22</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:39:22</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -110883,7 +110328,7 @@
     <barcode>isteburada_BYK4015</barcode>
     <eklenme_tarihi>2026-02-12 11:39:10</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:39:10</siralam_tarihi>
-    <miktar>18</miktar>
+    <miktar>17</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -111076,7 +110521,7 @@
     <barcode>isteburada_BYK4011</barcode>
     <eklenme_tarihi>2026-02-12 11:38:51</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:38:51</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>7</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -111910,7 +111355,7 @@
     <barcode>isteburada_BYK3976</barcode>
     <eklenme_tarihi>2026-02-12 11:34:19</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:34:19</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>13</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -112362,7 +111807,7 @@
     <barcode>isteburada_BYK3961</barcode>
     <eklenme_tarihi>2026-02-12 11:32:19</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:32:19</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -113410,7 +112855,7 @@
     <barcode>isteburada_BYK3938</barcode>
     <eklenme_tarihi>2026-02-12 11:28:01</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:28:01</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>5</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -113927,7 +113372,7 @@
     <barcode>isteburada_BKO9977</barcode>
     <eklenme_tarihi>2025-04-12 11:49:07</eklenme_tarihi>
     <siralam_tarihi>2026-02-12 11:13:57</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>17</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -114657,66 +114102,6 @@
       <filtre>
         <name>Tarz</name>
         <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Altın Kaplama</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-    </filtreler>
-    <aciklama>-Marka Kalitesi: CM markasının yüksek standartlı kaplama teknolojisi ile üretilmiştir.
--Uzunluk: 60 cm uzunluğundadır-Materyal: Dayanıklı pirinç materyal üzerine 1. Sınıf 14K Gold (Altın) Rengi Kaplama uygulanmıştır.-Dayanıklılık: Doğru ve özenli kullanımda kararma ve renk solmasına karşı dirençlidir.-Kullanım Önerisi: Ürününüzün ışıltısını ve kaplama kalitesini uzun yıllar koruyabilmesi için parfüm, su, deterjan ve kimyasal maddelerle doğrudan temasından kaçınmanızı öneririz.-Cilt Uyarısı: Her cilt yapısının metal ve kaplamalara vereceği tepki (pH değerine bağlı olarak) farklılık gösterebilir.-Sağlıklı ve mutlu günlerde kullanmanız dileğiyle.</aciklama>
-  </Urun>
-  <Urun>
-    <adi>CM 14K Gold Renk Top Zincirli Model 60 cm Kadın Kolye</adi>
-    <stok_kodu>BKO10987</stok_kodu>
-    <product_id/>
-    <id>6981e1a104da8405ae055f15</id>
-    <barcode>isteburada_BKO10987</barcode>
-    <eklenme_tarihi>2026-02-03 12:53:05</eklenme_tarihi>
-    <siralam_tarihi>2026-02-03 12:53:05</siralam_tarihi>
-    <miktar>4</miktar>
-    <kategori>Kolye</kategori>
-    <AnaKategori>Kadın|Kolye|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1770129020_BKO10987.jpg</resim1>
-      <resim2>https://app.ebijuteri.com/storage/files/uploads/pimg/1770129020_BKO10987-2.jpg</resim2>
-      <resim3>https://app.ebijuteri.com/storage/files/uploads/pimg/6981e1a104da8405ae055f15-1ed3b3d3-a103-47c4-8ba6-eb4be1febcaa.jpg</resim3>
-    </resim>
-    <fiyat>
-      <son_kullanici>299.9</son_kullanici>
-      <bayi_fiyati>124.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Spor</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Abiye</value>
-      </filtre>
-      <filtre>
-        <name>Tarz</name>
-        <value>Klasik</value>
       </filtre>
       <filtre>
         <name>Renk</name>
@@ -115973,7 +115358,7 @@
     <barcode>isteburada_BKO10950</barcode>
     <eklenme_tarihi>2026-02-03 12:50:54</eklenme_tarihi>
     <siralam_tarihi>2026-02-03 12:50:54</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>2</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -117881,7 +117266,7 @@
     <barcode>isteburada_BKO10894</barcode>
     <eklenme_tarihi>2026-01-23 14:28:02</eklenme_tarihi>
     <siralam_tarihi>2026-01-23 14:28:02</siralam_tarihi>
-    <miktar>55</miktar>
+    <miktar>53</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -117907,7 +117292,7 @@
     <barcode>isteburada_BKO10892</barcode>
     <eklenme_tarihi>2026-01-23 14:28:00</eklenme_tarihi>
     <siralam_tarihi>2026-01-23 14:28:00</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>8</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -118022,7 +117407,7 @@
     <barcode>isteburada_BKO10880</barcode>
     <eklenme_tarihi>2026-01-23 14:27:52</eklenme_tarihi>
     <siralam_tarihi>2026-01-23 14:27:52</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>0</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -118111,7 +117496,7 @@
     <barcode>isteburada_BKO10874</barcode>
     <eklenme_tarihi>2026-01-23 14:26:42</eklenme_tarihi>
     <siralam_tarihi>2026-01-23 14:26:42</siralam_tarihi>
-    <miktar>45</miktar>
+    <miktar>43</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -118230,7 +117615,7 @@
     <barcode>isteburada_BKO10855</barcode>
     <eklenme_tarihi>2026-01-23 14:25:00</eklenme_tarihi>
     <siralam_tarihi>2026-01-23 14:25:00</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>14</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -118293,7 +117678,7 @@
     <barcode>isteburada_BKO10856</barcode>
     <eklenme_tarihi>2026-01-23 14:25:00</eklenme_tarihi>
     <siralam_tarihi>2026-01-23 14:25:00</siralam_tarihi>
-    <miktar>51</miktar>
+    <miktar>49</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -118669,7 +118054,7 @@
     <barcode>isteburada_BKO6818</barcode>
     <eklenme_tarihi>2022-11-03 15:32:02</eklenme_tarihi>
     <siralam_tarihi>2026-01-20 11:24:16</siralam_tarihi>
-    <miktar>22</miktar>
+    <miktar>23</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -120284,7 +119669,7 @@
     <barcode>isteburada_BB8214</barcode>
     <eklenme_tarihi>2025-12-27 09:11:33</eklenme_tarihi>
     <siralam_tarihi>2025-12-27 09:11:33</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>3</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -120934,7 +120319,7 @@
     <barcode>isteburada_BKP11551</barcode>
     <eklenme_tarihi>2025-12-27 08:55:04</eklenme_tarihi>
     <siralam_tarihi>2025-12-27 08:55:04</siralam_tarihi>
-    <miktar>27</miktar>
+    <miktar>26</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -121702,7 +121087,7 @@
     <barcode>isteburada_BKP10630</barcode>
     <eklenme_tarihi>2025-05-29 17:27:53</eklenme_tarihi>
     <siralam_tarihi>2025-12-24 12:20:28</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>14</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -121728,7 +121113,7 @@
     <barcode>isteburada_BKP11505</barcode>
     <eklenme_tarihi>2025-12-15 18:00:21</eklenme_tarihi>
     <siralam_tarihi>2025-12-15 18:00:21</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>11</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -122396,7 +121781,7 @@
     <barcode>isteburada_BKO10794</barcode>
     <eklenme_tarihi>2025-12-15 17:39:29</eklenme_tarihi>
     <siralam_tarihi>2025-12-15 17:39:29</siralam_tarihi>
-    <miktar>0</miktar>
+    <miktar>2</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -122518,7 +121903,7 @@
     <barcode>isteburada_BKO10768</barcode>
     <eklenme_tarihi>2025-12-15 17:30:38</eklenme_tarihi>
     <siralam_tarihi>2025-12-15 17:30:38</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>2</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -125715,7 +125100,7 @@
     <barcode>isteburada_BB8104</barcode>
     <eklenme_tarihi>2025-11-29 11:32:26</eklenme_tarihi>
     <siralam_tarihi>2025-11-29 11:32:26</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>11</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -126989,7 +126374,7 @@
     <barcode>isteburada_BKP11374</barcode>
     <eklenme_tarihi>2025-11-22 11:54:45</eklenme_tarihi>
     <siralam_tarihi>2025-11-22 11:54:45</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>9</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -127133,7 +126518,7 @@
     <barcode>isteburada_BKO10685</barcode>
     <eklenme_tarihi>2025-11-11 09:26:59</eklenme_tarihi>
     <siralam_tarihi>2025-11-11 09:26:59</siralam_tarihi>
-    <miktar>45</miktar>
+    <miktar>46</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -127680,7 +127065,7 @@
     <barcode>isteburada_BYK2852</barcode>
     <eklenme_tarihi>2023-11-29 12:52:24</eklenme_tarihi>
     <siralam_tarihi>2025-10-31 14:15:16</siralam_tarihi>
-    <miktar>47</miktar>
+    <miktar>45</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -129092,7 +128477,7 @@
     <barcode>isteburada_BKP11332</barcode>
     <eklenme_tarihi>2025-10-22 12:19:33</eklenme_tarihi>
     <siralam_tarihi>2025-10-22 12:19:33</siralam_tarihi>
-    <miktar>16</miktar>
+    <miktar>15</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -129795,7 +129180,7 @@
     <barcode>isteburada_BKO10589</barcode>
     <eklenme_tarihi>2025-09-16 13:12:56</eklenme_tarihi>
     <siralam_tarihi>2025-10-15 14:08:02</siralam_tarihi>
-    <miktar>64</miktar>
+    <miktar>62</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -129858,7 +129243,7 @@
     <barcode>isteburada_BKO10588</barcode>
     <eklenme_tarihi>2025-09-16 13:12:51</eklenme_tarihi>
     <siralam_tarihi>2025-10-15 14:08:02</siralam_tarihi>
-    <miktar>58</miktar>
+    <miktar>57</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -129921,7 +129306,7 @@
     <barcode>isteburada_BKO10592</barcode>
     <eklenme_tarihi>2025-09-16 13:13:08</eklenme_tarihi>
     <siralam_tarihi>2025-10-15 14:08:01</siralam_tarihi>
-    <miktar>42</miktar>
+    <miktar>41</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -135449,7 +134834,7 @@
     <barcode>isteburada_BKO10486</barcode>
     <eklenme_tarihi>2025-08-14 14:07:59</eklenme_tarihi>
     <siralam_tarihi>2025-08-14 14:07:59</siralam_tarihi>
-    <miktar>20</miktar>
+    <miktar>21</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -137821,7 +137206,7 @@
     <barcode>isteburada_BKP11120</barcode>
     <eklenme_tarihi>2025-08-09 11:03:02</eklenme_tarihi>
     <siralam_tarihi>2025-08-04 11:03:02</siralam_tarihi>
-    <miktar>60</miktar>
+    <miktar>62</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -139620,7 +139005,7 @@
     <barcode>isteburada_BKP10947</barcode>
     <eklenme_tarihi>2025-07-12 15:38:47</eklenme_tarihi>
     <siralam_tarihi>2025-07-12 15:38:47</siralam_tarihi>
-    <miktar>0</miktar>
+    <miktar>2</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -140352,7 +139737,7 @@
     <barcode>isteburada_BB6392</barcode>
     <eklenme_tarihi>2024-09-24 08:13:02</eklenme_tarihi>
     <siralam_tarihi>2025-07-05 07:36:52</siralam_tarihi>
-    <miktar>36</miktar>
+    <miktar>38</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -143557,7 +142942,7 @@
     <barcode>isteburada_BKO10271</barcode>
     <eklenme_tarihi>2025-06-03 11:05:12</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 14:21:41</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>18</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -143633,7 +143018,7 @@
     <barcode>isteburada_BKP10690</barcode>
     <eklenme_tarihi>2025-06-04 11:46:07</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 11:46:07</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>3</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -143851,7 +143236,7 @@
     <barcode>isteburada_BKP10684</barcode>
     <eklenme_tarihi>2025-06-04 11:45:18</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 11:45:18</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>14</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -143981,7 +143366,7 @@
     <barcode>isteburada_BKP10678</barcode>
     <eklenme_tarihi>2025-06-04 11:44:52</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 11:44:52</siralam_tarihi>
-    <miktar>27</miktar>
+    <miktar>28</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -144006,7 +143391,7 @@
     <barcode>isteburada_BKP10676</barcode>
     <eklenme_tarihi>2025-06-04 11:44:40</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 11:44:40</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>14</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -144073,7 +143458,7 @@
     <barcode>isteburada_BKP10673</barcode>
     <eklenme_tarihi>2025-06-04 11:44:34</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 11:44:34</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>2</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -144115,7 +143500,7 @@
     <barcode>isteburada_BKP10672</barcode>
     <eklenme_tarihi>2025-06-04 11:44:30</eklenme_tarihi>
     <siralam_tarihi>2025-06-04 11:44:30</siralam_tarihi>
-    <miktar>7</miktar>
+    <miktar>8</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -146650,7 +146035,7 @@
     <barcode>isteburada_BKP10573</barcode>
     <eklenme_tarihi>2025-05-21 11:24:22</eklenme_tarihi>
     <siralam_tarihi>2025-05-21 11:24:22</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>16</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -148465,7 +147850,7 @@
     <barcode>isteburada_BKO10187</barcode>
     <eklenme_tarihi>2025-05-12 11:36:38</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:36:38</siralam_tarihi>
-    <miktar>14</miktar>
+    <miktar>15</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -148555,7 +147940,7 @@
     <barcode>isteburada_BKO10186</barcode>
     <eklenme_tarihi>2025-05-12 11:36:37</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:36:37</siralam_tarihi>
-    <miktar>15</miktar>
+    <miktar>16</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -148598,7 +147983,7 @@
     <barcode>isteburada_BKO10183</barcode>
     <eklenme_tarihi>2025-05-12 11:36:35</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:36:35</siralam_tarihi>
-    <miktar>6</miktar>
+    <miktar>7</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -148645,7 +148030,7 @@
     <barcode>isteburada_BKO10177</barcode>
     <eklenme_tarihi>2025-05-12 11:35:58</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:35:58</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>2</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -148738,7 +148123,7 @@
     <barcode>isteburada_BKO10169</barcode>
     <eklenme_tarihi>2025-05-12 11:35:53</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:35:53</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>14</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -148968,7 +148353,7 @@
     <barcode>isteburada_BKO10151</barcode>
     <eklenme_tarihi>2025-05-12 11:35:40</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:35:40</siralam_tarihi>
-    <miktar>7</miktar>
+    <miktar>8</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -149014,7 +148399,7 @@
     <barcode>isteburada_BKO10149</barcode>
     <eklenme_tarihi>2025-05-12 11:35:39</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:35:39</siralam_tarihi>
-    <miktar>1</miktar>
+    <miktar>2</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -149106,7 +148491,7 @@
     <barcode>isteburada_BKO10146</barcode>
     <eklenme_tarihi>2025-05-12 11:35:37</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:35:37</siralam_tarihi>
-    <miktar>0</miktar>
+    <miktar>1</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -149152,7 +148537,7 @@
     <barcode>isteburada_BKO10134</barcode>
     <eklenme_tarihi>2025-05-12 11:35:29</eklenme_tarihi>
     <siralam_tarihi>2025-05-12 11:35:29</siralam_tarihi>
-    <miktar>11</miktar>
+    <miktar>12</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -150956,7 +150341,7 @@
     <barcode>isteburada_BYK2236</barcode>
     <eklenme_tarihi>2022-03-18 13:10:09</eklenme_tarihi>
     <siralam_tarihi>2025-04-21 16:59:34</siralam_tarihi>
-    <miktar>122</miktar>
+    <miktar>121</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -157863,7 +157248,7 @@
     <barcode>isteburada_BKO9781</barcode>
     <eklenme_tarihi>2025-02-04 13:59:44</eklenme_tarihi>
     <siralam_tarihi>2025-02-04 13:59:44</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>3</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -159589,7 +158974,7 @@
     <barcode>isteburada_BKP9002</barcode>
     <eklenme_tarihi>2024-05-31 19:09:18</eklenme_tarihi>
     <siralam_tarihi>2025-01-10 14:11:57</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>6</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -160431,7 +159816,7 @@
     <barcode>isteburada_BYK3537</barcode>
     <eklenme_tarihi>2025-01-08 12:52:14</eklenme_tarihi>
     <siralam_tarihi>2025-01-08 12:52:14</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -161013,7 +160398,7 @@
     <barcode>isteburada_BKP9964</barcode>
     <eklenme_tarihi>2025-01-08 12:39:06</eklenme_tarihi>
     <siralam_tarihi>2025-01-08 12:39:06</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>9</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -166898,7 +166283,7 @@
     <barcode>isteburada_PR1337</barcode>
     <eklenme_tarihi>2024-11-21 15:30:11</eklenme_tarihi>
     <siralam_tarihi>2024-11-21 15:30:11</siralam_tarihi>
-    <miktar>3</miktar>
+    <miktar>4</miktar>
     <kategori>Piercing</kategori>
     <AnaKategori>Kadın|Piercing|</AnaKategori>
     <kdv>20</kdv>
@@ -167962,7 +167347,7 @@
     <barcode>isteburada_PR1247</barcode>
     <eklenme_tarihi>2024-11-21 15:20:17</eklenme_tarihi>
     <siralam_tarihi>2024-11-21 15:20:17</siralam_tarihi>
-    <miktar>24</miktar>
+    <miktar>25</miktar>
     <kategori>Piercing</kategori>
     <AnaKategori>Kadın|Piercing|</AnaKategori>
     <kdv>20</kdv>
@@ -168000,7 +167385,7 @@
     <barcode>isteburada_PR1245</barcode>
     <eklenme_tarihi>2024-11-21 15:20:08</eklenme_tarihi>
     <siralam_tarihi>2024-11-21 15:20:08</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>6</miktar>
     <kategori>Piercing</kategori>
     <AnaKategori>Kadın|Piercing|</AnaKategori>
     <kdv>20</kdv>
@@ -168664,47 +168049,6 @@
       <filtre>
         <name>Renk</name>
         <value>Gümüş</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Ürün tipi 316L çeliktir kararmaz paslanmaz.- Sağlıklı ve mutlu günlerde kullanmanız&amp;nbsp;dileğiyle…</aciklama>
-  </Urun>
-  <Urun>
-    <adi>316L Çelik Gold Renk Güneş Model Kadın Küpe</adi>
-    <stok_kodu>BKP9712</stok_kodu>
-    <product_id/>
-    <id>6737589c4916ca05ce0dbb6d</id>
-    <barcode>isteburada_BKP9712</barcode>
-    <eklenme_tarihi>2024-11-15 15:20:12</eklenme_tarihi>
-    <siralam_tarihi>2024-11-15 15:20:12</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Küpe</kategori>
-    <AnaKategori>Kadın|Küpe|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/1731682620_BKP9712.jpg</resim1>
-    </resim>
-    <fiyat>
-      <son_kullanici>199.9</son_kullanici>
-      <bayi_fiyati>79.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Çelik</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Altın</value>
       </filtre>
       <filtre>
         <name>Beden</name>
@@ -170781,7 +170125,7 @@
     <barcode>isteburada_BYK3313</barcode>
     <eklenme_tarihi>2024-10-11 14:55:07</eklenme_tarihi>
     <siralam_tarihi>2024-10-11 14:55:07</siralam_tarihi>
-    <miktar>11</miktar>
+    <miktar>10</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -171847,7 +171191,7 @@
     <barcode>isteburada_BKO9244</barcode>
     <eklenme_tarihi>2024-09-20 12:00:44</eklenme_tarihi>
     <siralam_tarihi>2024-09-20 12:00:44</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>3</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -172713,7 +172057,7 @@
     <barcode>isteburada_BYK3295</barcode>
     <eklenme_tarihi>2024-09-18 11:26:14</eklenme_tarihi>
     <siralam_tarihi>2024-09-18 11:26:14</siralam_tarihi>
-    <miktar>13</miktar>
+    <miktar>12</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -173185,7 +172529,7 @@
     <barcode>isteburada_BKO9130</barcode>
     <eklenme_tarihi>2024-09-05 13:37:29</eklenme_tarihi>
     <siralam_tarihi>2024-09-05 13:37:29</siralam_tarihi>
-    <miktar>5</miktar>
+    <miktar>3</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -173256,7 +172600,7 @@
     <barcode>isteburada_BKO9126</barcode>
     <eklenme_tarihi>2024-09-05 13:37:17</eklenme_tarihi>
     <siralam_tarihi>2024-09-05 13:37:17</siralam_tarihi>
-    <miktar>25</miktar>
+    <miktar>23</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -173348,7 +172692,7 @@
     <barcode>isteburada_BKO9100</barcode>
     <eklenme_tarihi>2024-09-05 13:35:59</eklenme_tarihi>
     <siralam_tarihi>2024-09-05 13:35:59</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>2</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
@@ -174565,7 +173909,7 @@
     <barcode>isteburada_BKP9337</barcode>
     <eklenme_tarihi>2024-08-16 15:34:55</eklenme_tarihi>
     <siralam_tarihi>2024-08-16 15:34:55</siralam_tarihi>
-    <miktar>27</miktar>
+    <miktar>28</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -174657,7 +174001,7 @@
     <barcode>isteburada_BKP9335</barcode>
     <eklenme_tarihi>2024-08-16 15:34:50</eklenme_tarihi>
     <siralam_tarihi>2024-08-16 15:34:50</siralam_tarihi>
-    <miktar>19</miktar>
+    <miktar>20</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -179290,7 +178634,7 @@
     <barcode>isteburada_BKP9027</barcode>
     <eklenme_tarihi>2024-06-25 17:01:27</eklenme_tarihi>
     <siralam_tarihi>2024-06-25 17:01:27</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>5</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -180107,7 +179451,7 @@
     <barcode>isteburada_BYK3162</barcode>
     <eklenme_tarihi>2024-06-05 10:08:49</eklenme_tarihi>
     <siralam_tarihi>2024-06-05 17:46:08</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -180798,7 +180142,7 @@
     <barcode>isteburada_BKP8992</barcode>
     <eklenme_tarihi>2024-05-31 19:08:09</eklenme_tarihi>
     <siralam_tarihi>2024-05-31 19:08:09</siralam_tarihi>
-    <miktar>33</miktar>
+    <miktar>35</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -183800,48 +183144,6 @@
     <aciklama>- Ürün materyali pirinçtir.&amp;nbsp;- Dikkatli kullanımda kararma, renk atma olmaz.&amp;nbsp;- Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
   </Urun>
   <Urun>
-    <adi>Pirinç Gümüş Renk Sarmal Model Kadın Küpe</adi>
-    <stok_kodu>BKP8726</stok_kodu>
-    <product_id/>
-    <id>6638e3665a4ce0cea80179d4</id>
-    <barcode>isteburada_BKP8726</barcode>
-    <eklenme_tarihi>2024-05-06 16:04:22</eklenme_tarihi>
-    <siralam_tarihi>2024-05-06 16:04:22</siralam_tarihi>
-    <miktar>0</miktar>
-    <kategori>Küpe</kategori>
-    <AnaKategori>Kadın|Küpe|</AnaKategori>
-    <kdv>20</kdv>
-    <resim>
-      <resim1>https://app.ebijuteri.com/storage/files/uploads/pimg/6638e3665a4ce0cea80179d4-c00651cd-1ecb-4f68-8268-0495f2c38d7d.jpg</resim1>
-      <resim2>https://app.ebijuteri.com/storage/files/uploads/pimg/1715068904_BKP8726.jpg</resim2>
-    </resim>
-    <fiyat>
-      <son_kullanici>119.9</son_kullanici>
-      <bayi_fiyati>49.9</bayi_fiyati>
-      <para_birimi>TL</para_birimi>
-    </fiyat>
-    <marka>Clariss</marka>
-    <filtreler>
-      <filtre>
-        <name>Tarz</name>
-        <value>Günlük Kullanım</value>
-      </filtre>
-      <filtre>
-        <name>Materyal</name>
-        <value>Pirinç</value>
-      </filtre>
-      <filtre>
-        <name>Renk</name>
-        <value>Gümüş</value>
-      </filtre>
-      <filtre>
-        <name>Beden</name>
-        <value>Standart</value>
-      </filtre>
-    </filtreler>
-    <aciklama>- Ürün materyali pirinçtir.&amp;nbsp;- Dikkatli kullanımda kararma, renk atma olmaz.&amp;nbsp;- Ayrıca teninizin bijuteri , kaplama ürünleri kullanmaya uygun olması gerekmektedir. (Bazı tenlerin karartma yaptığı unutulmamalıdır.)- Sağlıklı ve mutlu günlerde kullanmanız dileğiyle…</aciklama>
-  </Urun>
-  <Urun>
     <adi>Pirinç Gold Renk Zirkon Taşlı Kalp Model VIP Seri Kadın Bileklik</adi>
     <stok_kodu>BB5847</stok_kodu>
     <product_id/>
@@ -184226,7 +183528,7 @@
     <barcode>isteburada_BYK3094</barcode>
     <eklenme_tarihi>2024-04-19 12:24:14</eklenme_tarihi>
     <siralam_tarihi>2024-04-19 12:24:14</siralam_tarihi>
-    <miktar>34</miktar>
+    <miktar>32</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -185258,7 +184560,7 @@
     <barcode>isteburada_BYK2073</barcode>
     <eklenme_tarihi>2021-11-05 12:17:18</eklenme_tarihi>
     <siralam_tarihi>2024-02-29 15:56:50</siralam_tarihi>
-    <miktar>31</miktar>
+    <miktar>29</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -185741,7 +185043,7 @@
     <barcode>isteburada_BB5820</barcode>
     <eklenme_tarihi>2024-02-16 14:41:10</eklenme_tarihi>
     <siralam_tarihi>2024-02-16 14:41:10</siralam_tarihi>
-    <miktar>12</miktar>
+    <miktar>11</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -185812,7 +185114,7 @@
     <barcode>isteburada_BKP8393</barcode>
     <eklenme_tarihi>2024-02-07 13:53:09</eklenme_tarihi>
     <siralam_tarihi>2024-02-07 13:53:09</siralam_tarihi>
-    <miktar>4</miktar>
+    <miktar>3</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -186923,7 +186225,7 @@
     <barcode>isteburada_BYK2858</barcode>
     <eklenme_tarihi>2023-12-14 13:48:11</eklenme_tarihi>
     <siralam_tarihi>2023-12-22 14:02:46</siralam_tarihi>
-    <miktar>83</miktar>
+    <miktar>80</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -186995,7 +186297,7 @@
     <barcode>isteburada_BYK2765</barcode>
     <eklenme_tarihi>2023-09-04 14:55:53</eklenme_tarihi>
     <siralam_tarihi>2023-12-18 15:27:18</siralam_tarihi>
-    <miktar>10</miktar>
+    <miktar>9</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -188204,7 +187506,7 @@
     <barcode>isteburada_BKP6316</barcode>
     <eklenme_tarihi>2022-03-23 11:41:17</eklenme_tarihi>
     <siralam_tarihi>2023-09-21 17:37:14</siralam_tarihi>
-    <miktar>8</miktar>
+    <miktar>7</miktar>
     <kategori>Küpe</kategori>
     <AnaKategori>Kadın|Küpe|</AnaKategori>
     <kdv>20</kdv>
@@ -188524,7 +187826,7 @@
     <barcode>isteburada_BYK2589</barcode>
     <eklenme_tarihi>2023-06-12 11:54:25</eklenme_tarihi>
     <siralam_tarihi>2023-06-12 11:54:25</siralam_tarihi>
-    <miktar>9</miktar>
+    <miktar>8</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -188561,7 +187863,7 @@
     <barcode>isteburada_BYK2485</barcode>
     <eklenme_tarihi>2022-12-22 13:27:48</eklenme_tarihi>
     <siralam_tarihi>2023-06-06 15:11:34</siralam_tarihi>
-    <miktar>30</miktar>
+    <miktar>28</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -188702,7 +188004,7 @@
     <barcode>isteburada_BYK2032</barcode>
     <eklenme_tarihi>2021-11-05 12:08:12</eklenme_tarihi>
     <siralam_tarihi>2023-04-08 12:07:32</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>0</miktar>
     <kategori>Bayan Yüzük ve Kombinler</kategori>
     <AnaKategori>Kadın|Bayan Yüzük ve Kombinler|</AnaKategori>
     <kdv>20</kdv>
@@ -188880,7 +188182,7 @@
     <barcode>isteburada_BB4748</barcode>
     <eklenme_tarihi>2022-12-22 13:19:12</eklenme_tarihi>
     <siralam_tarihi>2022-12-22 13:19:12</siralam_tarihi>
-    <miktar>2</miktar>
+    <miktar>0</miktar>
     <kategori>Bayan Bileklik</kategori>
     <AnaKategori>Kadın|Bayan Bileklik|</AnaKategori>
     <kdv>20</kdv>
@@ -189086,7 +188388,7 @@
     <barcode>isteburada_BKO6332</barcode>
     <eklenme_tarihi>2022-04-08 10:39:44</eklenme_tarihi>
     <siralam_tarihi>2022-04-08 10:39:44</siralam_tarihi>
-    <miktar>7</miktar>
+    <miktar>6</miktar>
     <kategori>Kolye</kategori>
     <AnaKategori>Kadın|Kolye|</AnaKategori>
     <kdv>20</kdv>
